@@ -38,6 +38,12 @@ properties/3/replication_mode = 2
 properties/4/path = NodePath(".:sync_notebook_open")
 properties/4/spawn = true
 properties/4/replication_mode = 2
+properties/5/path = NodePath(".:sync_net_pitch")
+properties/5/spawn = true
+properties/5/replication_mode = 1
+properties/6/path = NodePath(".:sync_net_body_yaw")
+properties/6/spawn = true
+properties/6/replication_mode = 1
 
 [node name="Player" type="CharacterBody3D" node_paths=PackedStringArray("camera", "interaction_raycast", "wall_check_raycast", "voice_node", "notebook", "tool_socket", "held_item_socket")]
 collision_layer = 2

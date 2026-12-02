@@ -1,10 +1,10 @@
 class_name SanLutoBuildInfo
 extends RefCounted
 
-const VERSION := "1.0.0"
-const BUILD_NUMBER := 1
-const GIT_REPO_URL := "https://github.com/Rhadepakreth/P-talo-Y-Campana-Updates"
-const DEFAULT_MANIFEST_URL := "https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates/manifest.json"
+const VERSION := "1.0.1"
+const BUILD_NUMBER := 2
+const GIT_REPO_URL := "https://github.com/Rhadepakreth/Petalo-Y-Campana-Updates"
+const DEFAULT_MANIFEST_URL := "https://raw.githubusercontent.com/Rhadepakreth/Petalo-Y-Campana-Updates/main/updates/manifest.json"
 
 static func _all_cli_args() -> PackedStringArray:
 	var out := PackedStringArray()

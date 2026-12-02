@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "repository": "https://github.com/Rhadepakreth/P-talo-Y-Campana-Updates",
+  "repository": "https://github.com/Rhadepakreth/Petalo-Y-Campana-Updates",
   "channels": {
     "full": {
-      "version": "1.0.0",
-      "build_number": 1,
+      "version": "1.0.1",
+      "build_number": 2,
       "engine_version": "4.7.2",
       "binary_update": false,
-      "pck_size": 26388560,
-      "pck_sha256": "452499cc11e34aa69d98bfd4ca19fc75e96d538ad5906b399b5a5c096174aab2",
-      "release_notes": "Version 1.0.0 (build 1) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
-      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates/patch_full.pck",
+      "pck_size": 26397360,
+      "pck_sha256": "6b4cb0481b852999fdd0e79045b3405270d3c0a1cb5decccff4375b0f0043201",
+      "release_notes": "Version 1.0.1 (build 2) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
+      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/Petalo-Y-Campana-Updates/main/updates/patch_full.pck",
       "pck_chunks": []
     },
     "beta": {
-      "version": "1.0.0",
-      "build_number": 1,
+      "version": "1.0.1",
+      "build_number": 2,
       "engine_version": "4.7.2",
       "binary_update": false,
-      "pck_size": 26388560,
-      "pck_sha256": "3f274253268e827c15183f099809a3b727c9e8d4eb428bbc94d2639acd0f7970",
-      "release_notes": "Version 1.0.0 (build 1) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
-      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates/patch_beta.pck",
+      "pck_size": 26397360,
+      "pck_sha256": "4336b130130ae7f021457652ecf721a34f5a59d8e6c3d10bb94f11a8c5cc2310",
+      "release_notes": "Version 1.0.1 (build 2) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
+      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/Petalo-Y-Campana-Updates/main/updates/patch_beta.pck",
       "pck_chunks": []
     }
   }

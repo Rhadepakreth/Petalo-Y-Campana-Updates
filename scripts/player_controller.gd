@@ -11,6 +11,8 @@ const SLAP_VICTIM_IMMUNITY := 5.5
 const SLAP_RANGE := 2.45
 const RAGDOLL_GROUND_PAUSE := 0.42
 const RAGDOLL_STANDUP_DURATION := 1.05
+const HEAD_TRACK_MAX_YAW := deg_to_rad(70.0)   # 140° cône horizontal (70° gauche / 70° droite)
+const HEAD_TRACK_MAX_PITCH := deg_to_rad(70.0) # 140° cône vertical (70° haut / 70° bas)
 
 enum RagdollPhase {
 	NONE = 0,
@@ -129,10 +131,19 @@ var _highlighted_peephole_house: SanLutoHouse = null
 # Propriétés synchronisées via MultiplayerSynchronizer pour interpolation fluide sur les clients
 var sync_net_pos: Vector3 = Vector3.ZERO
 var sync_net_yaw: float = 0.0
+var sync_net_pitch: float = 0.0
+var sync_net_body_yaw: float = 0.0
 var sync_net_horiz_speed: float = 0.0
 var sync_is_whispering: bool = false
 var sync_notebook_open: bool = false
 var _net_interp_initialized: bool = false
+
+# Suivi tête 3P (cône 140° = ±70° H/V) & pivot du corps au-delà du seuil horizontal
+var _body_yaw: float = 0.0
+var _head_look_yaw_offset: float = 0.0
+var _head_look_pitch: float = 0.0
+var _body_turn_rate: float = 0.0
+var _last_pos_for_teleport: Vector3 = Vector3.ZERO
 
 signal interaction_prompt_changed(text: String)
 signal interactable_focus_changed(active: bool)
@@ -190,6 +201,10 @@ func _ready() -> void:
 		is_bot = true
 	sync_net_pos = global_position
 	sync_net_yaw = rotation.y
+	sync_net_body_yaw = rotation.y
+	sync_net_pitch = 0.0
+	_body_yaw = rotation.y
+	_last_pos_for_teleport = global_position
 
 	var placeholder_mesh := get_node_or_null("PlayerMesh") as Node3D
 	if placeholder_mesh:
@@ -429,7 +444,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			rotate_y(-event.relative.x * MOUSE_SENSITIVITY)
 			if camera:
 				camera.rotate_x(-event.relative.y * MOUSE_SENSITIVITY)
-				camera.rotation.x = clampf(camera.rotation.x, deg_to_rad(-80.0), deg_to_rad(80.0))
+				camera.rotation.x = clampf(camera.rotation.x, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
 
 	if voice_node:
 		if event.is_action_pressed("whisper"):
@@ -463,6 +478,7 @@ func _process(delta: float) -> void:
 		_apply_remote_interpolation(delta)
 
 	var horiz_speed := Vector2(velocity.x, velocity.z).length() if has_local_vel else sync_net_horiz_speed
+	_update_body_and_head_tracking(delta, has_local_vel, horiz_speed)
 	if _active_emote_id != -1:
 		if not is_alive or is_ragdolled() or is_peeking or horiz_speed > 0.65:
 			cancel_emote()
@@ -557,11 +573,17 @@ func _process(delta: float) -> void:
 		_fps_arms_rig.set_active_emote(_active_emote_id if (_ragdoll_phase == RagdollPhase.NONE and is_alive) else -1, _active_emote_timer, _active_emote_dur)
 		_fps_arms_rig.update_fps(delta, horiz_speed, is_alive and (_ragdoll_phase == RagdollPhase.NONE or _ragdoll_phase == RagdollPhase.STANDING_UP), is_peeking)
 
+	if _anim_player:
+		_anim_player.speed_scale = 1.0
 	if is_ragdolled() or _active_emote_id != -1:
 		_play_locomotion_anim("Idle")
 	elif horiz_speed > 4.6:
 		_play_locomotion_anim("Run")
 	elif horiz_speed > 0.25:
+		_play_locomotion_anim("Walk")
+	elif _body_turn_rate > 0.45 and is_alive:
+		if _anim_player:
+			_anim_player.speed_scale = 0.85
 		_play_locomotion_anim("Walk")
 	else:
 		_play_locomotion_anim("Idle")
@@ -626,6 +648,9 @@ func _physics_process(delta: float) -> void:
 func _push_network_sync_state() -> void:
 	sync_net_pos = global_position
 	sync_net_yaw = rotation.y
+	if not is_bot:
+		sync_net_pitch = clampf(camera.rotation.x, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH) if camera else 0.0
+	sync_net_body_yaw = _body_yaw
 	sync_net_horiz_speed = Vector2(velocity.x, velocity.z).length()
 	sync_is_whispering = voice_node.is_whispering if voice_node else false
 	sync_notebook_open = (notebook != null and notebook.is_open)
@@ -635,11 +660,17 @@ func _apply_remote_interpolation(delta: float) -> void:
 		if sync_net_pos.length_squared() > 0.001:
 			global_position = sync_net_pos
 			rotation.y = sync_net_yaw
+			_body_yaw = sync_net_body_yaw
+			_head_look_pitch = clampf(sync_net_pitch, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
+			_last_pos_for_teleport = global_position
 			_net_interp_initialized = true
 	else:
 		if global_position.distance_to(sync_net_pos) > 4.5:
 			global_position = sync_net_pos
 			rotation.y = sync_net_yaw
+			_body_yaw = sync_net_body_yaw
+			_head_look_pitch = clampf(sync_net_pitch, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
+			_last_pos_for_teleport = global_position
 		elif _ragdoll_phase == RagdollPhase.NONE:
 			var t := minf(1.0, delta * 16.0)
 			global_position = global_position.lerp(sync_net_pos, t)
@@ -694,12 +725,17 @@ func _physics_process_bot(delta: float) -> void:
 	velocity.z = _bot_desired_velocity.z
 
 	var look_dir := Vector3.ZERO
+	var desired_pitch := 0.0
 	if _bot_has_look_target:
-		look_dir = _bot_look_target - global_position
-		look_dir.y = 0.0
+		var delta_vec := _bot_look_target - (global_position + Vector3(0.0, 1.55 * _avatar_scale_mult, 0.0))
+		look_dir = Vector3(delta_vec.x, 0.0, delta_vec.z)
+		var horiz_d := Vector2(delta_vec.x, delta_vec.z).length()
+		if horiz_d > 0.05:
+			desired_pitch = clampf(atan2(delta_vec.y, horiz_d), -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
 	elif Vector2(velocity.x, velocity.z).length() > 0.2:
 		look_dir = Vector3(velocity.x, 0.0, velocity.z)
 
+	sync_net_pitch = lerpf(sync_net_pitch, desired_pitch, minf(1.0, delta * 6.0))
 	if look_dir.length_squared() > 0.01:
 		var target_yaw := atan2(-look_dir.x, -look_dir.z)
 		rotation.y = lerp_angle(rotation.y, target_yaw, delta * 7.0)
@@ -1774,7 +1810,7 @@ func _update_first_person_camera_ragdoll(delta: float) -> void:
 
 		var next_pitch := lerpf(_cam_emote_applied_rot.x, target_e_pitch, minf(1.0, delta * 14.0))
 		var next_yaw := lerpf(_cam_emote_applied_rot.y, target_e_yaw, minf(1.0, delta * 14.0))
-		camera.rotation.x = clampf(camera.rotation.x + (next_pitch - _cam_emote_applied_rot.x), deg_to_rad(-82.0), deg_to_rad(82.0))
+		camera.rotation.x = clampf(camera.rotation.x + (next_pitch - _cam_emote_applied_rot.x), -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
 		rotate_y(next_yaw - _cam_emote_applied_rot.y)
 		_cam_emote_applied_rot = Vector2(next_pitch, next_yaw)
 
@@ -1845,6 +1881,79 @@ func _on_avatar_mixer_applied() -> void:
 			var skel_basis := _avatar_skel.global_transform.basis
 			var palm_world := _avatar_skel.to_global(_avatar_skel.get_bone_global_pose(r_h).origin + Vector3(0.0, 0.03 * _avatar_scale_mult, 0.06 * _avatar_scale_mult))
 			_avatar_hand_socket.global_transform = Transform3D(skel_basis.rotated(Vector3.UP, PI), palm_world)
+
+	_apply_third_person_head_tracking()
+
+func _update_body_and_head_tracking(delta: float, is_authoritative_actor: bool, horiz_speed: float) -> void:
+	if _last_pos_for_teleport.distance_squared_to(global_position) > 6.25:
+		_body_yaw = rotation.y
+		_body_turn_rate = 0.0
+	_last_pos_for_teleport = global_position
+
+	var prev_body_yaw := _body_yaw
+	var look_yaw := rotation.y
+	var raw_pitch := 0.0
+	if is_authoritative_actor:
+		if not is_bot and camera:
+			raw_pitch = clampf(camera.rotation.x, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
+		else:
+			raw_pitch = clampf(sync_net_pitch, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
+	else:
+		raw_pitch = clampf(sync_net_pitch, -HEAD_TRACK_MAX_PITCH, HEAD_TRACK_MAX_PITCH)
+
+	if is_ragdolled() or _active_emote_id != -1 or not is_alive:
+		_body_yaw = look_yaw
+		_head_look_yaw_offset = 0.0
+		_head_look_pitch = 0.0
+		_body_turn_rate = 0.0
+	elif is_authoritative_actor:
+		var yaw_diff := wrapf(look_yaw - _body_yaw, -PI, PI)
+		if horiz_speed > 0.25:
+			_body_yaw = lerp_angle(_body_yaw, look_yaw, minf(1.0, delta * 10.0))
+			yaw_diff = wrapf(look_yaw - _body_yaw, -PI, PI)
+		if yaw_diff > HEAD_TRACK_MAX_YAW:
+			_body_yaw = wrapf(look_yaw - HEAD_TRACK_MAX_YAW, -PI, PI)
+			yaw_diff = HEAD_TRACK_MAX_YAW
+		elif yaw_diff < -HEAD_TRACK_MAX_YAW:
+			_body_yaw = wrapf(look_yaw + HEAD_TRACK_MAX_YAW, -PI, PI)
+			yaw_diff = -HEAD_TRACK_MAX_YAW
+		_head_look_yaw_offset = clampf(yaw_diff, -HEAD_TRACK_MAX_YAW, HEAD_TRACK_MAX_YAW)
+		_head_look_pitch = raw_pitch
+		var step_yaw := absf(wrapf(_body_yaw - prev_body_yaw, -PI, PI))
+		var inst_rate := step_yaw / maxf(delta, 0.001)
+		_body_turn_rate = lerpf(_body_turn_rate, inst_rate, minf(1.0, delta * 14.0))
+	else:
+		_body_yaw = lerp_angle(_body_yaw, sync_net_body_yaw, minf(1.0, delta * 16.0))
+		var remote_diff := clampf(wrapf(look_yaw - _body_yaw, -PI, PI), -HEAD_TRACK_MAX_YAW, HEAD_TRACK_MAX_YAW)
+		_head_look_yaw_offset = lerpf(_head_look_yaw_offset, remote_diff, minf(1.0, delta * 16.0))
+		_head_look_pitch = lerpf(_head_look_pitch, raw_pitch, minf(1.0, delta * 16.0))
+		var step_yaw_r := absf(wrapf(_body_yaw - prev_body_yaw, -PI, PI))
+		_body_turn_rate = lerpf(_body_turn_rate, step_yaw_r / maxf(delta, 0.001), minf(1.0, delta * 14.0))
+
+	if _avatar_root and is_instance_valid(_avatar_root):
+		_avatar_root.rotation.y = PI + wrapf(_body_yaw - rotation.y, -PI, PI)
+
+func _apply_third_person_head_tracking() -> void:
+	if not _avatar_skel or not is_instance_valid(_avatar_skel) or not is_alive:
+		return
+	if absf(_head_look_yaw_offset) < 0.001 and absf(_head_look_pitch) < 0.001:
+		return
+	var neck_idx := _avatar_skel.find_bone("Neck")
+	var head_idx := _avatar_skel.find_bone("Head")
+	if neck_idx != -1:
+		_rotate_bone_in_model_space(neck_idx, _head_look_yaw_offset * 0.30, _head_look_pitch * 0.30)
+		if head_idx != -1:
+			_rotate_bone_in_model_space(head_idx, _head_look_yaw_offset * 0.70, _head_look_pitch * 0.70)
+	elif head_idx != -1:
+		_rotate_bone_in_model_space(head_idx, _head_look_yaw_offset, _head_look_pitch)
+	_avatar_skel.force_update_all_bone_transforms()
+
+func _rotate_bone_in_model_space(bone_idx: int, yaw_rad: float, pitch_rad: float) -> void:
+	var g_rest := _avatar_skel.get_bone_global_rest(bone_idx).basis.orthonormalized()
+	var model_rot := Basis(Vector3.UP, yaw_rad) * Basis(Vector3.RIGHT, -pitch_rad)
+	var delta_local := g_rest.inverse() * model_rot * g_rest
+	var cur_q := _avatar_skel.get_bone_pose_rotation(bone_idx)
+	_avatar_skel.set_bone_pose_rotation(bone_idx, cur_q * delta_local.get_rotation_quaternion())
 
 func _apply_ragdoll_skeleton_pose() -> void:
 	var hips_idx := _avatar_skel.find_bone("Hips")

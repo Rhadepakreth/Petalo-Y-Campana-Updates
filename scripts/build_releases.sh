@@ -3,7 +3,7 @@ set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 GODOT_BIN="${GODOT_BIN:-/Applications/Godot.app/Contents/MacOS/Godot}"
-REPO_RAW_BASE="https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates"
+REPO_RAW_BASE="https://raw.githubusercontent.com/Rhadepakreth/Petalo-Y-Campana-Updates/main/updates"
 CHUNK_BYTES=$((40 * 1024 * 1024))
 
 VERSION=$(grep -E 'const VERSION :=' "$PROJECT_DIR/scripts/san_luto_build_info.gd" | sed -E 's/.*"([^"]+)".*/\1/')
@@ -103,7 +103,7 @@ def prepare_channel(pck_path, channel):
 
 manifest = {
     "schema_version": 1,
-    "repository": "https://github.com/Rhadepakreth/P-talo-Y-Campana-Updates",
+    "repository": "https://github.com/Rhadepakreth/Petalo-Y-Campana-Updates",
     "channels": {
         "full": prepare_channel(full_pck, "full"),
         "beta": prepare_channel(beta_pck, "beta")

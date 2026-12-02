@@ -34,6 +34,7 @@ const RAMP_SAMPLES := 64           # 4 ms de fondu cosinus entrée/sortie
 var listener_is_eavesdropping: bool = false
 
 var _bus_name: String = ""
+var current_acoustic_bus: String = "Voice_Outdoor"
 var _low_pass_filter: AudioEffectLowPassFilter
 var _timer: float = 0.0
 
@@ -81,14 +82,33 @@ func _setup_dedicated_bus() -> void:
 	AudioServer.add_bus()
 	var bus_idx := AudioServer.bus_count - 1
 	AudioServer.set_bus_name(bus_idx, _bus_name)
-	var send_target := "VoiceChat" if AudioServer.get_bus_index("VoiceChat") != -1 else "Master"
-	AudioServer.set_bus_send(bus_idx, send_target)
 
 	_low_pass_filter = AudioEffectLowPassFilter.new()
 	_low_pass_filter.cutoff_hz = CUTOFF_CLEAR
 	AudioServer.add_bus_effect(bus_idx, _low_pass_filter)
 
 	bus = _bus_name
+	_update_acoustic_zone_send()
+
+func force_refresh_acoustics() -> void:
+	_update_acoustic_zone_send()
+
+func _update_acoustic_zone_send() -> void:
+	if _bus_name.is_empty():
+		return
+	var bus_idx := AudioServer.get_bus_index(_bus_name)
+	if bus_idx == -1:
+		return
+	var target_bus := "VoiceChat"
+	if SanLutoAudio and is_inside_tree():
+		target_bus = SanLutoAudio.get_voice_bus_for_position(global_position)
+	elif SanLutoAudio:
+		target_bus = "Voice_Outdoor"
+	if AudioServer.get_bus_index(target_bus) == -1:
+		target_bus = "VoiceChat" if AudioServer.get_bus_index("VoiceChat") != -1 else "Master"
+	if current_acoustic_bus != target_bus or AudioServer.get_bus_send(bus_idx) != target_bus:
+		current_acoustic_bus = target_bus
+		AudioServer.set_bus_send(bus_idx, target_bus)
 
 func _setup_voip_generator() -> void:
 	_voip_gen = AudioStreamGenerator.new()
@@ -307,6 +327,7 @@ func _crossfade_merge_frames(a: PackedFloat32Array, b: PackedFloat32Array) -> Pa
 	return merged
 
 func _evaluate_occlusion() -> void:
+	_update_acoustic_zone_send()
 	var camera := get_viewport().get_camera_3d()
 	if not camera:
 		return

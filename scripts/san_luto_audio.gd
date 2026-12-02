@@ -31,10 +31,30 @@ const MORPHOLOGY_PROFILE := {
 	"child_light": {"pitch_min": 1.24, "pitch_max": 1.35, "db": -3.8, "cutoff_mul": 1.12}
 }
 
+enum AcousticZone {
+	OUTDOOR = 0,
+	SMALL_ROOM_HOUSE = 1,
+	SMALL_CHURCH = 2
+}
+
+const ACOUSTIC_BUS_SFX := {
+	AcousticZone.OUTDOOR: "SFX_Outdoor",
+	AcousticZone.SMALL_ROOM_HOUSE: "SFX_House",
+	AcousticZone.SMALL_CHURCH: "SFX_Church"
+}
+
+const ACOUSTIC_BUS_VOICE := {
+	AcousticZone.OUTDOOR: "Voice_Outdoor",
+	AcousticZone.SMALL_ROOM_HOUSE: "Voice_House",
+	AcousticZone.SMALL_CHURCH: "Voice_Church"
+}
+
 var _global_player: AudioStreamPlayer
 var _footstep_banks: Dictionary = {} # { surface: Array[AudioStream] }
+var _custom_sfx_cache: Dictionary = {} # { sfx_id: AudioStream ou null }
 var _last_step_idx_by_peer: Dictionary = {}
 var last_spatial_event_kind: String = ""
+var last_spatial_acoustic_zone: int = AcousticZone.OUTDOOR
 var spatial_door_events_played: int = 0
 var spatial_footstep_events_played: int = 0
 
@@ -65,55 +85,56 @@ func _connect_trial_manager() -> void:
 
 func _on_vote_petal_updated(accused_id: int, count: int, _req: int, _lid: int, _lv: int) -> void:
 	if accused_id != -1 and count > 0:
-		_play_3d(null, Vector3(0, 1.4, 0), 640.0, 0.18, "noise", 16.0, -12.0)
+		_play_3d(null, Vector3(0, 1.4, 0), 640.0, 0.18, "noise", 16.0, -12.0, "vote_petal_drop")
 
 func _on_voice_notification(entry: Dictionary) -> void:
 	var mode := str(entry.get("mode", "normal"))
 	if mode == "whisper":
-		_play_global(null, 520.0, 0.14, "noise", -20.0)
+		_play_global(null, 520.0, 0.14, "noise", -20.0, "voice_notif_whisper")
 	elif mode in ["normal", "eavesdrop", "trial"]:
-		_play_global(null, 392.0, 0.10, "chime", -22.0)
+		_play_global(null, 392.0, 0.10, "chime", -22.0, "voice_notif_speech")
 
 func _on_phase_changed(new_phase: GameStateMachine.Phase) -> void:
 	match new_phase:
 		GameStateMachine.Phase.TRIAL:
-			_play_global(sfx_campana_trial, 196.0, 2.2, "bell", -4.0)
+			_play_global(sfx_campana_trial, 196.0, 2.2, "bell", -4.0, "campana_trial")
 		GameStateMachine.Phase.NIGHT:
-			_play_global(sfx_campana_night, 130.8, 3.0, "bell", -2.0)
+			_play_global(sfx_campana_night, 130.8, 3.0, "bell", -2.0, "campana_night")
 		GameStateMachine.Phase.DAY:
-			_play_global(sfx_campana_dawn, 293.6, 1.8, "bell", -6.0)
+			_play_global(sfx_campana_dawn, 293.6, 1.8, "bell", -6.0, "campana_dawn")
 
 func _on_execution_resolved(executed_id: int, _reason: String = "") -> void:
 	if executed_id != -1:
 		# Coup solennel de la Campana suivi du souffle d'extinction du cierge dans le copal
-		_play_global(sfx_execution, 110.0, 2.8, "bell", 0.0)
+		_play_global(sfx_execution, 110.0, 2.8, "bell", 0.0, "campana_execution")
 		var timer := get_tree().create_timer(0.28)
 		timer.timeout.connect(func() -> void:
-			_play_3d(null, Vector3(0, 1.5, 0), 260.0, 0.95, "noise", 24.0, -3.0)
+			_play_3d(null, Vector3(0, 1.5, 0), 260.0, 0.95, "noise", 24.0, -3.0, "execution_candle_snuff")
 		)
 
 func _on_match_ended(_winner_camp: String, _reason: String = "") -> void:
-	_play_global(sfx_campana_dawn, 220.0, 3.5, "bell", -2.0)
+	_play_global(sfx_campana_dawn, 220.0, 3.5, "bell", -2.0, "campana_match_end")
 
 func _on_medaillon_feedback(count: int) -> void:
 	var freq := 440.0 if count == 0 else (311.0 if count == 1 else 233.0)
-	_play_global(sfx_medaillon, freq, 0.9, "chime", -8.0)
+	var sfx_id := "medaillon_clear" if count == 0 else ("medaillon_one" if count == 1 else "medaillon_two")
+	_play_global(sfx_medaillon, freq, 0.9, "chime", -8.0, sfx_id)
 
 func _on_astrolabe_feedback(is_positive: bool, _target_a: int = -1, _target_b: int = -1) -> void:
 	var freq := 587.0 if is_positive else 349.0
-	_play_global(sfx_astrolabe, freq, 1.2, "chime", -8.0)
+	_play_global(sfx_astrolabe, freq, 1.2, "chime", -8.0, "astrolabe_positive" if is_positive else "astrolabe_negative")
 
 func _on_traspaso_triggered(_new_nahual_id: int) -> void:
-	_play_global(sfx_traspaso, 110.0, 2.0, "bell", -4.0)
+	_play_global(sfx_traspaso, 110.0, 2.0, "bell", -4.0, "traspaso_nahual")
 
 func _on_curandero_ward_placed(pos: Vector3) -> void:
-	_play_3d(sfx_curandero_petals, pos, 520.0, 0.45, "noise", 10.0, -10.0)
+	_play_3d(sfx_curandero_petals, pos, 520.0, 0.45, "noise", 10.0, -10.0, "curandero_petals")
 
 func _on_nahual_repelled(pos: Vector3) -> void:
-	_play_3d(sfx_nahual_repelled, pos, 180.0, 0.8, "noise", 25.0, -2.0)
+	_play_3d(sfx_nahual_repelled, pos, 180.0, 0.8, "noise", 25.0, -2.0, "nahual_repelled")
 
 func _on_night_kill(_victim_id: int, pos: Vector3) -> void:
-	_play_3d(sfx_night_kill, pos, 85.0, 0.7, "thud", 20.0, -3.0)
+	_play_3d(sfx_night_kill, pos, 85.0, 0.7, "thud", 20.0, -3.0, "night_kill")
 
 func _on_charro_fired(shooter_id: int, _target_id: int, _killed: bool) -> void:
 	var pos := Vector3.ZERO
@@ -121,15 +142,66 @@ func _on_charro_fired(shooter_id: int, _target_id: int, _killed: bool) -> void:
 		if str(node.name).to_int() == shooter_id:
 			pos = node.global_position
 			break
-	_play_3d(sfx_charro_shot, pos, 140.0, 0.35, "shot", 60.0, 2.0)
+	_play_3d(sfx_charro_shot, pos, 140.0, 0.35, "shot", 60.0, 2.0, "charro_shot")
 
-func _play_global(stream: AudioStream, freq: float, duration: float, kind: String, vol_db: float) -> void:
+func load_custom_sfx_if_present(sfx_id: String) -> AudioStream:
+	if sfx_id.is_empty():
+		return null
+	if _custom_sfx_cache.has(sfx_id):
+		return _custom_sfx_cache[sfx_id] as AudioStream
+	var resolved: AudioStream = null
+	for ext in ["ogg", "wav", "mp3"]:
+		var p := "res://assets/SFX/CUSTOM/%s.%s" % [sfx_id, ext]
+		if ResourceLoader.exists(p):
+			var st := load(p) as AudioStream
+			if st:
+				if st is AudioStreamOggVorbis:
+					(st as AudioStreamOggVorbis).loop = false
+				resolved = st
+				break
+	_custom_sfx_cache[sfx_id] = resolved
+	return resolved
+
+func _play_global(stream: AudioStream, freq: float, duration: float, kind: String, vol_db: float, sfx_id: String = "") -> void:
+	var custom := load_custom_sfx_if_present(sfx_id)
+	var chosen := custom if custom else stream
 	_global_player.volume_db = vol_db
-	if stream:
-		_global_player.stream = stream
+	if chosen:
+		_global_player.stream = chosen
 		_global_player.play()
 	else:
 		_play_procedural(_global_player, freq, duration, kind)
+
+func classify_acoustic_zone(pos: Vector3) -> int:
+	# 1. Église paroissiale de départ (SanLutoChurchLobby en (0, 0, -95.0))
+	if absf(pos.x) <= 8.85 and pos.z >= -107.2 and pos.z <= -83.2 and pos.y >= -0.4 and pos.y <= 9.2:
+		return AcousticZone.SMALL_CHURCH
+
+	# 2. Intérieur de l'une des 14 maisons coloniales (petite pièce adobe & bois)
+	for lot in SanLutoBootstrap.VILLAGE_LOTS:
+		var lot_pos: Vector3 = lot["pos"] as Vector3
+		var dx := pos.x - lot_pos.x
+		var dz := pos.z - lot_pos.z
+		if absf(dx) > 5.0 or absf(dz) > 5.0:
+			continue
+		var yaw_rad := deg_to_rad(float(lot["yaw"]))
+		var c := cos(-yaw_rad)
+		var s := sin(-yaw_rad)
+		var lx := dx * c + dz * s
+		var lz := -dx * s + dz * c
+		if absf(lx) <= 2.90 and lz >= -3.60 and lz <= 3.55 and pos.y >= 0.05 and pos.y <= 3.60:
+			return AcousticZone.SMALL_ROOM_HOUSE
+
+	return AcousticZone.OUTDOOR
+
+func get_sfx_bus_for_position(pos: Vector3) -> String:
+	var zone := classify_acoustic_zone(pos)
+	last_spatial_acoustic_zone = zone
+	return str(ACOUSTIC_BUS_SFX.get(zone, "SFX"))
+
+func get_voice_bus_for_position(pos: Vector3) -> String:
+	var zone := classify_acoustic_zone(pos)
+	return str(ACOUSTIC_BUS_VOICE.get(zone, "VoiceChat"))
 
 func _ensure_audio_buses() -> void:
 	for bus_name in ["VoiceChat", "SFX"]:
@@ -138,6 +210,58 @@ func _ensure_audio_buses() -> void:
 			var idx := AudioServer.bus_count - 1
 			AudioServer.set_bus_name(idx, bus_name)
 			AudioServer.set_bus_send(idx, "Master")
+
+	# Sous-bus SFX environnementaux -> routés vers "SFX" (pilotés par le curseur Effets [M])
+	_ensure_acoustic_subbus("SFX_Outdoor", "SFX", 0.30, 0.86, 0.45, 0.25, 10.0, 0.08, 0.04, 0.98, 0.0, 0.0, 0.0)
+	_ensure_acoustic_subbus("SFX_House",   "SFX", 0.22, 0.68, 0.60, 0.12,  7.0, 0.22, 0.28, 0.89, 1.8, 0.0, -1.5)
+	_ensure_acoustic_subbus("SFX_Church",  "SFX", 0.66, 0.28, 0.92, 0.16, 25.0, 0.38, 0.42, 0.84, 1.5, 1.0, -2.0)
+
+	# Sous-bus Chat Vocal spatialisé -> routés vers "VoiceChat" (pilotés par le curseur Voix [M])
+	_ensure_acoustic_subbus("Voice_Outdoor", "VoiceChat", 0.30, 0.85, 0.45, 0.22, 10.0, 0.08, 0.04, 0.98, 0.0, 0.0, 0.0)
+	_ensure_acoustic_subbus("Voice_House",   "VoiceChat", 0.23, 0.66, 0.62, 0.14,  8.0, 0.20, 0.27, 0.90, 1.4, 0.4, -1.2)
+	_ensure_acoustic_subbus("Voice_Church",  "VoiceChat", 0.66, 0.28, 0.92, 0.18, 26.0, 0.36, 0.40, 0.85, 1.4, 1.2, -1.6)
+
+func _ensure_acoustic_subbus(
+	bus_name: String,
+	send_target: String,
+	room_size: float,
+	damping: float,
+	spread: float,
+	hipass: float,
+	predelay_ms: float,
+	predelay_fb: float,
+	wet: float,
+	dry: float,
+	eq_low_db: float,
+	eq_mid_db: float,
+	eq_high_db: float
+) -> void:
+	var idx := AudioServer.get_bus_index(bus_name)
+	if idx == -1:
+		AudioServer.add_bus()
+		idx = AudioServer.bus_count - 1
+		AudioServer.set_bus_name(idx, bus_name)
+	AudioServer.set_bus_send(idx, send_target)
+	if AudioServer.get_bus_effect_count(idx) > 0:
+		return
+
+	if absf(eq_low_db) > 0.01 or absf(eq_mid_db) > 0.01 or absf(eq_high_db) > 0.01:
+		var eq := AudioEffectEQ6.new()
+		eq.set_band_gain_db(2, eq_low_db)  # 320 Hz chaleur pièce/église
+		eq.set_band_gain_db(3, eq_mid_db)  # 1000 Hz présence pierre
+		eq.set_band_gain_db(5, eq_high_db) # 10000 Hz absorption mur/stuc
+		AudioServer.add_bus_effect(idx, eq)
+
+	var rev := AudioEffectReverb.new()
+	rev.room_size = room_size
+	rev.damping = damping
+	rev.spread = spread
+	rev.hipass = hipass
+	rev.predelay_msec = predelay_ms
+	rev.predelay_feedback = predelay_fb
+	rev.wet = wet
+	rev.dry = dry
+	AudioServer.add_bus_effect(idx, rev)
 
 func set_bus_linear_volume(bus_name: String, linear_val: float) -> void:
 	var idx := AudioServer.get_bus_index(bus_name)
@@ -271,10 +395,12 @@ func _play_occluded_3d(
 	stream: AudioStream = null,
 	pitch_scale: float = 1.0
 ) -> void:
+	var custom_stream := load_custom_sfx_if_present(kind)
+	var chosen_stream := custom_stream if custom_stream else stream
 	if not get_tree() or not get_tree().current_scene:
 		return
 	var p3d := AudioStreamPlayer3D.new()
-	p3d.bus = "SFX"
+	p3d.bus = get_sfx_bus_for_position(pos)
 	p3d.max_distance = max_dist
 	p3d.unit_size = unit_sz
 	p3d.pitch_scale = pitch_scale
@@ -301,43 +427,47 @@ func _play_occluded_3d(
 	p3d.attenuation_filter_cutoff_hz = filter_hz
 	get_tree().current_scene.add_child(p3d)
 	p3d.global_position = pos
-	if stream:
-		p3d.stream = stream
+	if chosen_stream:
+		p3d.stream = chosen_stream
 		p3d.play()
 	else:
 		_play_procedural(p3d, freq, duration, kind)
-	var timer := get_tree().create_timer(duration + 0.22)
+	var eff_dur := chosen_stream.get_length() / maxf(pitch_scale, 0.5) if chosen_stream else duration
+	var timer := get_tree().create_timer(eff_dur + 0.22)
 	timer.timeout.connect(p3d.queue_free)
 
 func play_item_pickup_3d(pos: Vector3) -> void:
 	_play_occluded_3d(pos, 320.0, 0.16, "item_pickup", 10.0, -13.0, 2.5, 2800.0)
 
 func play_ofrenda_deposit_3d(pos: Vector3) -> void:
-	_play_3d(null, pos, 330.0, 0.42, "chime", 24.0, -8.0)
+	_play_3d(null, pos, 330.0, 0.42, "chime", 24.0, -8.0, "ofrenda_deposit")
 
 func play_alibi_clue_2d(is_stolen: bool) -> void:
-	_play_global(null, 220.0 if is_stolen else 294.0, 0.28, "chime", -11.0)
+	_play_global(null, 220.0 if is_stolen else 294.0, 0.28, "chime", -11.0, "alibi_stolen" if is_stolen else "alibi_examined")
 
 func play_paper_notebook_2d(open_state: bool) -> void:
-	_play_global(null, 480.0 if open_state else 360.0, 0.11, "paper_rustle", -16.0)
+	_play_global(null, 480.0 if open_state else 360.0, 0.11, "paper_rustle", -16.0, "notebook_open" if open_state else "notebook_close")
 
 func play_judas_shutter_2d(open_state: bool) -> void:
-	_play_global(null, 210.0 if open_state else 165.0, 0.10, "judas_shutter", -15.5)
+	_play_global(null, 210.0 if open_state else 165.0, 0.10, "judas_shutter", -15.5, "judas_open" if open_state else "judas_close")
 
-func _play_3d(stream: AudioStream, pos: Vector3, freq: float, duration: float, kind: String, max_dist: float, vol_db: float) -> void:
+func _play_3d(stream: AudioStream, pos: Vector3, freq: float, duration: float, kind: String, max_dist: float, vol_db: float, sfx_id: String = "") -> void:
+	var custom_stream := load_custom_sfx_if_present(sfx_id if not sfx_id.is_empty() else kind)
+	var chosen_stream := custom_stream if custom_stream else stream
 	var p3d := AudioStreamPlayer3D.new()
-	p3d.bus = "SFX"
+	p3d.bus = get_sfx_bus_for_position(pos)
 	p3d.max_distance = max_dist
 	p3d.volume_db = vol_db
 	p3d.unit_size = 6.0
 	get_tree().current_scene.add_child(p3d)
 	p3d.global_position = pos
-	if stream:
-		p3d.stream = stream
+	if chosen_stream:
+		p3d.stream = chosen_stream
 		p3d.play()
 	else:
 		_play_procedural(p3d, freq, duration, kind)
-	var timer := get_tree().create_timer(duration + 0.25)
+	var eff_dur := chosen_stream.get_length() if chosen_stream else duration
+	var timer := get_tree().create_timer(eff_dur + 0.25)
 	timer.timeout.connect(p3d.queue_free)
 
 func _play_procedural(player: Node, freq: float, duration: float, kind: String) -> void:
@@ -464,6 +594,10 @@ func play_ragdoll_thud_3d(pos: Vector3) -> void:
 	_play_occluded_3d(pos, 85.0, 0.22, "ragdoll_thud", 16.0, -5.0, 4.0, 2200.0)
 
 func play_emote_sfx_3d(pos: Vector3, sfx_kind: String) -> void:
+	var custom := load_custom_sfx_if_present(sfx_kind)
+	if custom:
+		_play_occluded_3d(pos, 240.0, custom.get_length(), sfx_kind, 14.0, -7.0, 3.5, 4800.0, custom)
+		return
 	match sfx_kind:
 		"arm_slap":
 			play_slap_impact_3d(pos)

@@ -131,6 +131,7 @@ func _process(delta: float) -> void:
 		var cam := get_viewport().get_camera_3d()
 		if cam:
 			_loopback_voice_node.global_position = cam.global_position + (-cam.global_transform.basis.z * 0.6)
+			_loopback_voice_node.force_refresh_acoustics()
 
 func _capture_and_process_mic_frames(delta: float) -> void:
 	if mic_mode == MicMode.MUTED:
