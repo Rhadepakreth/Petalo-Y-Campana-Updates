@@ -1,0 +1,68 @@
+Credit lines for CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+If you share or re-host one of these mesh files under CC BY, keep its line with it
+(the same line covers that model's .fbx, .usdz, .usda and .obj). Under the Polyfork
+licence no credit is needed. LICENSE.txt has both.
+
+agave.glb  Agave by Polyfork (https://polyfork.dev/asset/agave-faf53a), CC BY 4.0
+alebrije.glb  Alebrije by Polyfork (https://polyfork.dev/asset/alebrije-ea2ca0), CC BY 4.0
+altar-figurine.glb  Altar Figurine by Polyfork (https://polyfork.dev/asset/altar-figurine-908964), CC BY 4.0
+bougainvillea-wall.glb  Bougainvillea Wall by Polyfork (https://polyfork.dev/asset/bougainvillea-wall-b67305), CC BY 4.0
+brass-candelabra.glb  Brass Candelabra by Polyfork (https://polyfork.dev/asset/brass-candelabra-89ab76), CC BY 4.0
+burro-with-panniers.glb  Burro With Marigold Panniers by Polyfork (https://polyfork.dev/asset/burro-with-marigold-panniers-1f04ab), CC BY 4.0
+calavera-child.glb  Child With A Painted Face by Polyfork (https://polyfork.dev/asset/child-with-a-painted-b8a19f), CC BY 4.0
+cantina-table-set.glb  Cantina Table by Polyfork (https://polyfork.dev/asset/cantina-table-ef03e3), CC BY 4.0
+capilla-shrine.glb  Roadside Capilla Shrine by Polyfork (https://polyfork.dev/asset/roadside-capilla-shrine-c63056), CC BY 4.0
+cemetery-gate.glb  Cemetery Gate by Polyfork (https://polyfork.dev/asset/cemetery-gate-6a18fc), CC BY 4.0
+cemetery-wall-run.glb  Cemetery Wall Run by Polyfork (https://polyfork.dev/asset/cemetery-wall-run-9c8a94), CC BY 4.0
+cempasuchil-arch.glb  Cempasúchil Arch by Polyfork (https://polyfork.dev/asset/cempas-chil-arch-18b848), CC BY 4.0
+cempasuchil-field-tile.glb  Cempasúchil Field Plot Tile by Polyfork (https://polyfork.dev/asset/cempas-chil-field-plot-4e36ba), CC BY 4.0
+cempasuchil-pot.glb  Cempasúchil Pot by Polyfork (https://polyfork.dev/asset/cempas-chil-pot-04c481), CC BY 4.0
+childs-grave.glb  Child's Grave by Polyfork (https://polyfork.dev/asset/child-s-grave-d45e1a), CC BY 4.0
+cirio-stand.glb  Cirio Stand by Polyfork (https://polyfork.dev/asset/cirio-stand-828e85), CC BY 4.0
+cobbled-street-tile.glb  Cobbled Street Tile by Polyfork (https://polyfork.dev/asset/cobbled-street-tile-054385), CC BY 4.0
+colonial-house.glb  Colonial House by Polyfork (https://polyfork.dev/asset/colonial-house-d6f8fd), CC BY 4.0
+colonial-lamp-post.glb  Colonial Lamp Post by Polyfork (https://polyfork.dev/asset/colonial-lamp-post-eb85f8), CC BY 4.0
+copal-burner.glb  Copal Burner by Polyfork (https://polyfork.dev/asset/copal-burner-0b0774), CC BY 4.0
+el-catrin.glb  El Catrín by Polyfork (https://polyfork.dev/asset/el-catr-n-be48ea), CC BY 4.0
+elote-cart.glb  Elote Cart by Polyfork (https://polyfork.dev/asset/elote-cart-a8fb49), CC BY 4.0
+family-mausoleum.glb  Family Mausoleum by Polyfork (https://polyfork.dev/asset/family-mausoleum-4cc14c), CC BY 4.0
+flower-bicycle.glb  Flower Bicycle by Polyfork (https://polyfork.dev/asset/flower-bicycle-284d0e), CC BY 4.0
+flower-hand-cart.glb  Flower Seller's Hand Cart by Polyfork (https://polyfork.dev/asset/flower-seller-s-hand-d617f9), CC BY 4.0
+flower-vendor.glb  Flower Vendor by Polyfork (https://polyfork.dev/asset/flower-vendor-bc708b), CC BY 4.0
+grandmother-rebozo.glb  Grandmother In A Rebozo by Polyfork (https://polyfork.dev/asset/grandmother-in-a-rebozo-4d5190), CC BY 4.0
+grave-cross.glb  Grave Cross by Polyfork (https://polyfork.dev/asset/grave-cross-95b3e9), CC BY 4.0
+grave-plot.glb  Grave Plot by Polyfork (https://polyfork.dev/asset/grave-plot-36b895), CC BY 4.0
+gravel-path-tile.glb  Cemetery Gravel Path Tile by Polyfork (https://polyfork.dev/asset/cemetery-gravel-path-tile-d41d0d), CC BY 4.0
+iron-cemetery-fence-run.glb  Iron Cemetery Fence Run by Polyfork (https://polyfork.dev/asset/iron-cemetery-fence-run-cb78a9), CC BY 4.0
+la-catrina.glb  La Catrina by Polyfork (https://polyfork.dev/asset/la-catrina-b427ca), CC BY 4.0
+marigold-pickup.glb  Marigold Pickup by Polyfork (https://polyfork.dev/asset/marigold-pickup-f4b6f9), CC BY 4.0
+market-stall.glb  Mercado Stall by Polyfork (https://polyfork.dev/asset/mercado-stall-6e6ba3), CC BY 4.0
+mesquite-tree.glb  Mesquite Tree by Polyfork (https://polyfork.dev/asset/mesquite-tree-bc5141), CC BY 4.0
+mojiganga.glb  Mojiganga by Polyfork (https://polyfork.dev/asset/mojiganga-b12391), CC BY 4.0
+nicho-wall-run.glb  Nicho Wall Run by Polyfork (https://polyfork.dev/asset/nicho-wall-run-4a2672), CC BY 4.0
+nopal-cactus.glb  Nopal by Polyfork (https://polyfork.dev/asset/nopal-797b9a), CC BY 4.0
+offerings-tray.glb  Ofrenda Offerings Tray by Polyfork (https://polyfork.dev/asset/ofrenda-offerings-tray-5f3635), CC BY 4.0
+ofrenda-portrait-frame.glb  Ofrenda Portrait Frame by Polyfork (https://polyfork.dev/asset/ofrenda-portrait-frame-5f8d99), CC BY 4.0
+pan-de-muerto-plate.glb  Pan de Muerto Plate by Polyfork (https://polyfork.dev/asset/pan-de-muerto-plate-324b99), CC BY 4.0
+panteon-chapel.glb  Panteón Chapel by Polyfork (https://polyfork.dev/asset/pante-n-chapel-62dccd), CC BY 4.0
+panteon-cypress.glb  Panteón Cypress by Polyfork (https://polyfork.dev/asset/pante-n-cypress-a667ad), CC BY 4.0
+panteon-stair.glb  Panteón Stair by Polyfork (https://polyfork.dev/asset/pante-n-stair-935b52), CC BY 4.0
+papel-picado-string.glb  Papel Picado String by Polyfork (https://polyfork.dev/asset/papel-picado-string-9420a5), CC BY 4.0
+parish-church.glb  Parish Church by Polyfork (https://polyfork.dev/asset/parish-church-543cf8), CC BY 4.0
+plaza-bench.glb  Cast-Iron Plaza Bench by Polyfork (https://polyfork.dev/asset/cast-iron-plaza-bench-b4096d), CC BY 4.0
+plaza-flagstone-tile.glb  Plaza Flagstone Tile by Polyfork (https://polyfork.dev/asset/plaza-flagstone-tile-60599f), CC BY 4.0
+plaza-fountain.glb  Plaza Fountain by Polyfork (https://polyfork.dev/asset/plaza-fountain-5a5f6e), CC BY 4.0
+plaza-kiosco.glb  Plaza Kiosco by Polyfork (https://polyfork.dev/asset/plaza-kiosco-4a6c6e), CC BY 4.0
+portal-arcade-run.glb  Portal Arcade Run by Polyfork (https://polyfork.dev/asset/portal-arcade-run-a522b4), CC BY 4.0
+procession-float.glb  Procession Float by Polyfork (https://polyfork.dev/asset/procession-float-45cf1e), CC BY 4.0
+sawdust-carpet-tile.glb  Sawdust Carpet Tile by Polyfork (https://polyfork.dev/asset/sawdust-carpet-tile-182fbe), CC BY 4.0
+shopfront-house.glb  Shopfront House by Polyfork (https://polyfork.dev/asset/shopfront-house-43d94d), CC BY 4.0
+skeleton-mariachi.glb  Skeleton Mariachi by Polyfork (https://polyfork.dev/asset/skeleton-mariachi-c1b4d5), CC BY 4.0
+stone-grave-angel.glb  Stone Grave Angel by Polyfork (https://polyfork.dev/asset/stone-grave-angel-6eb6b3), CC BY 4.0
+sugar-skull.glb  Sugar Skull by Polyfork (https://polyfork.dev/asset/sugar-skull-b5a8b0), CC BY 4.0
+terrain.glb  Día de Muertos Terrain by Polyfork (https://polyfork.dev/asset/d-a-de-muertos-a1cedd), CC BY 4.0
+tiered-ofrenda-altar.glb  Tiered Ofrenda Altar by Polyfork (https://polyfork.dev/asset/tiered-ofrenda-altar-aafd36), CC BY 4.0
+town-welcome-arch.glb  Town Welcome Arch by Polyfork (https://polyfork.dev/asset/town-welcome-arch-d2af7d), CC BY 4.0
+veladora-votives.glb  Veladoras by Polyfork (https://polyfork.dev/asset/veladoras-cdab5b), CC BY 4.0
+xoloitzcuintli.glb  Xoloitzcuintli by Polyfork (https://polyfork.dev/asset/xoloitzcuintli-1cd7c8), CC BY 4.0

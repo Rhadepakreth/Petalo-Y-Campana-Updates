@@ -1,0 +1,192 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_state_machine.gd" id="1_game_state_machine"]
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="2_game_manager"]
+[ext_resource type="Script" path="res://scripts/door_node.gd" id="3_door_node"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="4_player"]
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="5_player_controller"]
+[ext_resource type="Script" path="res://scripts/voice_occlusion.gd" id="6_voice_occlusion"]
+[ext_resource type="Script" path="res://scripts/trial_area.gd" id="7_trial_area"]
+[ext_resource type="Script" path="res://scripts/fade_controller.gd" id="8_fade_controller"]
+[ext_resource type="Script" path="res://scripts/storyteller_director.gd" id="9_storyteller_director"]
+[ext_resource type="Material" path="res://default_res/default_env.tres" id="10_env"]
+
+[sub_resource type="Environment" id="Environment1"]
+sky_type = "RenderSky"
+sky_mode = "AlwaysOnTop"
+sky_background = 4
+sky_fill_mode = "SkyColor"
+sky_color = Color(0.533333, 0.607843, 0.764706, 1)
+sky_rotation = Vector3(0, 0, 0)
+sky_height_min = -100
+sky_height_max = 1000
+sky_horizon_blend = 1
+sky_above_horizon_color = Color(0.533333, 0.607843, 0.764706, 1)
+sky_below_horizon_color = Color(0.388235, 0.388235, 0.388235, 1)
+sky_horizon_color = Color(0.768627, 0.811765, 0.901961, 1)
+sky_ambient_energy = 1
+sky_diffuse_energy = 1
+sky_specular_energy = 1
+sky_orientation = 0
+tonemap_mode = 0
+exposure = 1
+fog_enabled = true
+fog_depth_begin = 10
+fog_depth_end = 100
+fog_altitude_begin = 0
+fog_altitude_end = 100
+fog_altitude_fade = 0
+fog_height = 0
+fog_saturation = 0
+fog_light_energy = 0.05
+fog_light_color = Color(1, 1, 1, 1)
+fog_ambient_light_energy = 0
+fog_ssaos_enabled = false
+fog_ssil_enabled = false
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.01
+volumetric_fog_light_energy = 0.05
+volumetric_fog_light_color = Color(1, 1, 1, 1)
+volumetric_fog_depth_begin = 0
+volumetric_fog_depth_end = 100
+volumetric_fog_volume_mask = 0
+volumetric_fog_first_pass_factor = 1
+volumetric_fog_screen_ratio = 0.5
+volumetric_fog_tileable = false
+
+[sub_resource type="DirectionalLight3D" id="DirectionalLight3D1"]
+shadow_enabled = true
+shadow_amount = 0.5
+shadow_normal_bias = -0.001
+shadow_max_distance = 50
+shadow_expand = 0.01
+shadow_atlas_size = 2048
+light_energy = 1.2
+light_color = Color(1, 0.95, 0.85, 1)
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="RayCast3D" id="RayCast3D1"]
+target_position = Vector3(0, 0, -1.2)
+collision_mask = 1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D1"]
+size = Vector3(20, 5, 10)
+
+[node name="Main" type="Node"]
+multimode = 0
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("2_game_manager")
+
+[node name="GameStateMachine" type="Node" parent="."]
+script = ExtResource("1_game_state_machine")
+
+[node name="StorytellerDirector" type="Node" parent="."]
+script = ExtResource("9_storyteller_director")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+h_offset = 0
+v_offset = 0
+near = 0.1
+far = 4000
+projection = 0
+fov = 70
+size = 1
+cull_mask = 1048575
+keep_scale = false
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment1")
+
+[node name="DirectionalLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.642788, 0.766044, 0, -0.766044, 0.642788, 0, 0, 0)
+shadow_enabled = true
+shadow_amount = 0.5
+light_energy = 1.2
+light_color = Color(1, 0.95, 0.85, 1)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="FadeOverlay" type="ColorRect" parent="UI"]
+anchors_preset = 15
+anchor_right = 1
+anchor_bottom = 1
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="PhaseLabel" type="Label" parent="UI"]
+offset_left = 10
+offset_top = 10
+offset_right = 1910
+offset_bottom = 60
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Phase: DAY"
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="TimerLabel" type="Label" parent="UI"]
+offset_left = 10
+offset_top = 70
+offset_right = 400
+offset_bottom = 120
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "Time: 0:00"
+horizontal_alignment = 0
+vertical_alignment = 0
+
+[node name="House" type="Node3D" parent="."]
+
+[node name="Door_0" type="StaticBody3D" parent="House"]
+position = Vector3(0, 1, 0)
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("3_door_node")
+
+[node name="Door_1" type="StaticBody3D" parent="House"]
+position = Vector3(5, 1, 0)
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("3_door_node")
+
+[node name="Door_2" type="StaticBody3D" parent="House"]
+position = Vector3(10, 1, 0)
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("3_door_node")
+
+[node name="TrialArea" type="Area3D" parent="."]
+position = Vector3(0, 0, -20)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TrialArea"]
+shape = SubResource("BoxShape3D1")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+position = Vector3(0, 2, 0)
+groups = "local_player"
+
+[node name="PlayerController" type="Node" parent="Player"]
+script = ExtResource("5_player_controller")
+
+[node name="VoiceOcclusion" type="AudioStreamPlayer3D" parent="Player/PlayerController"]
+script = ExtResource("6_voice_occlusion")
+bus = "Voice_1"
+attenuation_model = 1
+max_distance = 12
+unit_size = 2
+
+[node name="InteractionRaycast" type="RayCast3D" parent="Player/PlayerController"]
+script = SubResource("RayCast3D1")
+target_position = Vector3(0, 0, -1.2)
+collision_mask = 1
+
+[node name="PlayerMesh" type="MeshInstance3D" parent="Player"]
+position = Vector3(0, -0.5, 0)
+
+[node name="HeadLight" type="PointLight3D" parent="Player"]
+position = Vector3(0, 1.5, 0)
+light_energy = 0.5
+range = 8
+
+[node name="PlayerCollision" type="CollisionShape3D" parent="Player"]
+position = Vector3(0, -0.5, 0)

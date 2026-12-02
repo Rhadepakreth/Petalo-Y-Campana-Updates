@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/Rhadepakreth/P-talo-Y-Campana-Updates",
+  "channels": {
+    "full": {
+      "version": "1.0.0",
+      "build_number": 1,
+      "engine_version": "4.7.2",
+      "binary_update": false,
+      "pck_size": 26388560,
+      "pck_sha256": "452499cc11e34aa69d98bfd4ca19fc75e96d538ad5906b399b5a5c096174aab2",
+      "release_notes": "Version 1.0.0 (build 1) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
+      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates/patch_full.pck",
+      "pck_chunks": []
+    },
+    "beta": {
+      "version": "1.0.0",
+      "build_number": 1,
+      "engine_version": "4.7.2",
+      "binary_update": false,
+      "pck_size": 26388560,
+      "pck_sha256": "3f274253268e827c15183f099809a3b727c9e8d4eb428bbc94d2639acd0f7970",
+      "release_notes": "Version 1.0.0 (build 1) — San Luto, chat vocal 16 kHz, salons publics/privés et église paroissiale enrichie.",
+      "pck_url": "https://raw.githubusercontent.com/Rhadepakreth/P-talo-Y-Campana-Updates/main/updates/patch_beta.pck",
+      "pck_chunks": []
+    }
+  }
+}

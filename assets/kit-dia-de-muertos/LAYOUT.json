@@ -1,0 +1,7068 @@
+[
+  {
+    "part": "_terrain",
+    "module": "terrain.mjs",
+    "params": {
+      "colorway": "vigil-night",
+      "edges": "island",
+      "res": 1,
+      "span": 2,
+      "relief": 1,
+      "panteon": 1,
+      "plaza": 0,
+      "plots": 0,
+      "arroyo": 0,
+      "outcrops": 0,
+      "terrace": 0.3,
+      "pad": 0,
+      "flatten": 0,
+      "erosion": 0,
+      "earth": "#cf9f6a",
+      "crust": "#7a5335",
+      "gravel": "#9b9383",
+      "subsoil": "#8c4529",
+      "cantera": "#7d7568",
+      "marigold": "#f59a1e",
+      "cx": 6,
+      "cz": -3,
+      "seed": 1,
+      "pads": [
+        {
+          "x": 437,
+          "z": -151.7,
+          "w": 15,
+          "d": 16,
+          "y": 6.906234124511571
+        },
+        {
+          "x": 425,
+          "z": -143,
+          "w": 7.098300816289684,
+          "d": 5.396110880726674,
+          "y": 4.206234124511571
+        },
+        {
+          "x": 424,
+          "z": -155,
+          "w": 5.760060547841778,
+          "d": 7.300532367673871,
+          "y": 5.706234124511571
+        },
+        {
+          "x": 416,
+          "z": -125,
+          "w": 6.985245225280253,
+          "d": 5.2052583610790135,
+          "y": 4.306234124511572
+        },
+        {
+          "x": 426,
+          "z": -123,
+          "w": 5.640294042680403,
+          "d": 5.640294042680403,
+          "y": 6.006234124511572
+        },
+        {
+          "x": 436,
+          "z": -166,
+          "w": 7.728319769182697,
+          "d": 6.7609407185907955,
+          "y": 7.906234124511571
+        },
+        {
+          "x": 426,
+          "z": -110,
+          "w": 5.233823722716553,
+          "d": 5.233823722716553,
+          "y": 8.806234124511573
+        },
+        {
+          "x": 422,
+          "z": -133,
+          "w": 24,
+          "d": 2,
+          "y": 3.906234124511572
+        },
+        {
+          "x": 460,
+          "z": -94,
+          "w": 52,
+          "d": 24,
+          "y": 15.300004124511572
+        },
+        {
+          "x": 468,
+          "z": -109.5,
+          "w": 20,
+          "d": 7,
+          "y": 15.300004124511572
+        },
+        {
+          "x": 446,
+          "z": -110,
+          "w": 24,
+          "d": 8,
+          "y": 15.300004124511572
+        },
+        {
+          "x": 431,
+          "z": -92,
+          "w": 6,
+          "d": 6,
+          "y": 15.300004124511572
+        }
+      ]
+    },
+    "x": -448,
+    "y": -12.106,
+    "z": 128,
+    "ry": 0
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.4,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.31,
+      "tone": 0.5
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.71,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.39,
+      "tone": 0.36
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.77,
+      "tone": 0.62
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -11,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.5,
+      "tone": 0.39
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.32,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 4,
+      "wear": 0.48,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.34,
+      "tone": 0.36
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.61,
+      "tone": 0.41
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.77,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -9,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.38,
+      "tone": 0.58
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.62,
+      "tone": 0.36
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.39,
+      "tone": 0.45
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 6,
+      "wear": 0.64,
+      "tone": 0.43
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.65,
+      "tone": 0.35
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.41,
+      "tone": 0.46
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -7,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.62,
+      "tone": 0.6
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.5,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.47,
+      "tone": 0.4
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.49,
+      "tone": 0.4
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.59,
+      "tone": 0.37
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.71,
+      "tone": 0.5
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -5,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.37,
+      "tone": 0.37
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.75,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.66,
+      "tone": 0.39
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.59,
+      "tone": 0.53
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.47,
+      "tone": 0.54
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.6,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -3,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.57,
+      "tone": 0.65
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.64,
+      "tone": 0.37
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.62,
+      "tone": 0.38
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 6,
+      "wear": 0.79,
+      "tone": 0.36
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.36,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 6,
+      "wear": 0.27,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": -1,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.29,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.46,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.65,
+      "tone": 0.49
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.65,
+      "tone": 0.54
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.76,
+      "tone": 0.46
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.36,
+      "tone": 0.53
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 1,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.68,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.77,
+      "tone": 0.34
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 6,
+      "wear": 0.54,
+      "tone": 0.44
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.52,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.59,
+      "tone": 0.47
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.55,
+      "tone": 0.64
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 3,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.38,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.3,
+      "tone": 0.3
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.58,
+      "tone": 0.39
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.28,
+      "tone": 0.4
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.66,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.34,
+      "tone": 0.41
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 5,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.43,
+      "tone": 0.38
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.4,
+      "tone": 0.59
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.66,
+      "tone": 0.46
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.61,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 4,
+      "wear": 0.49,
+      "tone": 0.58
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 4,
+      "wear": 0.36,
+      "tone": 0.43
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 7,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.38,
+      "tone": 0.4
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.27,
+      "tone": 0.57
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.57,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.41,
+      "tone": 0.32
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.48,
+      "tone": 0.31
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.58,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 9,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.33,
+      "tone": 0.6
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.73,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.56,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.71,
+      "tone": 0.41
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.41,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.61,
+      "tone": 0.35
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 11,
+    "y": 3.198,
+    "z": 45,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.25,
+      "tone": 0.32
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 13,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.72,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 13,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.34,
+      "tone": 0.48
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 13,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.43,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 13,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.66,
+      "tone": 0.48
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 13,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.55,
+      "tone": 0.48
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 15,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.76,
+      "tone": 0.49
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 15,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 8,
+      "wear": 0.57,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 15,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.62,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 15,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 5,
+      "wear": 0.51,
+      "tone": 0.46
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 15,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 2,
+      "wear": 0.25,
+      "tone": 0.55
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.43,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 4,
+      "wear": 0.77,
+      "tone": 0.49
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 1,
+      "wear": 0.41,
+      "tone": 0.4
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "courses": 6,
+      "joint": 0.004,
+      "arrangement": 3,
+      "wear": 0.56,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 7,
+      "wear": 0.54,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "plaza-flagstone-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "courses": 5,
+      "joint": 0.004,
+      "arrangement": 6,
+      "wear": 0.69,
+      "tone": 0.53
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.22,
+      "sunken": 0,
+      "tone": 0.43
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 37,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.64
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 21,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0.51,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 21,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.59
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 23,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.22,
+      "sunken": 0,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 23,
+    "y": 3.198,
+    "z": 37,
+    "ry": 90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.48
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 25,
+    "y": 3.198,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 25,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.22,
+      "sunken": 0,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 27,
+    "y": 3.198,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.48
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 27,
+    "y": 3.198,
+    "z": 37,
+    "ry": 90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 29,
+    "y": 3.198,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.58
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 29,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 31,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0.65,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 31,
+    "y": 3.198,
+    "z": 37,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.22,
+      "sunken": 0,
+      "tone": 0.57
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 33,
+    "y": 3.198,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.51
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 33,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.26,
+      "sunken": 0.84,
+      "tone": 0.33
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 35,
+    "y": 3.198,
+    "z": 35,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.64
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 35,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.57
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 23,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 23,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.42
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 25,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.26,
+      "sunken": 0,
+      "tone": 0.47
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 25,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.61
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 27,
+    "ry": 90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.22,
+      "sunken": 0,
+      "tone": 0.63
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 27,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.56
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 29,
+    "ry": 90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 29,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0.77,
+      "tone": 0.41
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 31,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0.46,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 31,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0.6,
+      "tone": 0.47
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 17,
+    "y": 3.198,
+    "z": 33,
+    "ry": 0,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.59
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 19,
+    "y": 3.198,
+    "z": 33,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.26,
+      "sunken": 0.62,
+      "tone": 0.6
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": -13,
+    "y": 3.198,
+    "z": 35,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.49
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -15,
+    "y": 3.198,
+    "z": 35,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 5
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -17,
+    "y": 3.198,
+    "z": 35,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 2
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": -13,
+    "y": 3.198,
+    "z": 37,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.24,
+      "sunken": 0,
+      "tone": 0.57
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -15,
+    "y": 3.198,
+    "z": 37,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 0
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -17,
+    "y": 3.198,
+    "z": 37,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 0
+    }
+  },
+  {
+    "part": "sawdust-carpet-tile",
+    "x": 17,
+    "y": 3.248,
+    "z": 23,
+    "ry": 0,
+    "params": {
+      "pattern": "skull"
+    }
+  },
+  {
+    "part": "sawdust-carpet-tile",
+    "x": 19,
+    "y": 3.248,
+    "z": 23,
+    "ry": 0,
+    "params": {
+      "pattern": "flower"
+    }
+  },
+  {
+    "part": "sawdust-carpet-tile",
+    "x": 17,
+    "y": 3.248,
+    "z": 25,
+    "ry": 0,
+    "params": {
+      "pattern": "border"
+    }
+  },
+  {
+    "part": "sawdust-carpet-tile",
+    "x": 19,
+    "y": 3.248,
+    "z": 25,
+    "ry": 0,
+    "params": {
+      "pattern": "cross"
+    }
+  },
+  {
+    "part": "parish-church",
+    "x": -7,
+    "y": 3.198,
+    "z": 25,
+    "ry": 0,
+    "params": {
+      "towers": 2
+    }
+  },
+  {
+    "part": "capilla-shrine",
+    "x": -1,
+    "y": 3.198,
+    "z": 32.6,
+    "ry": 0
+  },
+  {
+    "part": "shopfront-house",
+    "x": 6,
+    "y": 3.198,
+    "z": 30,
+    "ry": 0,
+    "params": {
+      "shop": "cantina",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "colonial-house",
+    "x": 13,
+    "y": 3.198,
+    "z": 30,
+    "ry": 0,
+    "params": {
+      "colorway": "ochre",
+      "width": 6,
+      "storeys": 2,
+      "facade": "remate"
+    }
+  },
+  {
+    "part": "colonial-house",
+    "x": 24,
+    "y": 3.198,
+    "z": 26,
+    "ry": 0,
+    "params": {
+      "colorway": "cobalt",
+      "width": 8,
+      "storeys": 2,
+      "facade": "neoclasico"
+    }
+  },
+  {
+    "part": "colonial-house",
+    "x": 31,
+    "y": 3.198,
+    "z": 26,
+    "ry": 0,
+    "params": {
+      "colorway": "blanco",
+      "width": 6,
+      "storeys": 3,
+      "facade": "pueblo"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 21,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "end"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 23,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 25,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 27,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 29,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "portal-arcade-run",
+    "x": 31,
+    "y": 3.198,
+    "z": 32,
+    "ry": 0,
+    "params": {
+      "piece": "end"
+    }
+  },
+  {
+    "part": "town-welcome-arch",
+    "x": 34,
+    "y": 3.198,
+    "z": 36,
+    "ry": 90
+  },
+  {
+    "part": "colonial-house",
+    "x": 24,
+    "y": 3.198,
+    "z": 41,
+    "ry": 90,
+    "params": {
+      "width": 6,
+      "storeys": 1,
+      "colorway": "rosa",
+      "facade": "tejado"
+    }
+  },
+  {
+    "part": "tiered-ofrenda-altar",
+    "x": 21.15,
+    "y": 6.198,
+    "z": 42,
+    "ry": 90,
+    "params": {
+      "tiers": "7",
+      "colorway": "fiesta"
+    }
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": 22.55,
+    "y": 6.198,
+    "z": 42,
+    "ry": 90
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": 26.5,
+    "y": 6.198,
+    "z": 42,
+    "ry": 90,
+    "params": {
+      "colorway": "cal"
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 24.525,
+    "y": 5.598,
+    "z": 42,
+    "ry": 0,
+    "params": {
+      "colorway": "velada",
+      "span": "4"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 21.1,
+    "y": 6.198,
+    "z": 40.7,
+    "ry": 90,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "ofrenda-portrait-frame",
+    "x": 24.2,
+    "y": 6.198,
+    "z": 39.4,
+    "ry": 70,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "offerings-tray",
+    "x": 25.3,
+    "y": 6.198,
+    "z": 39.2,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "copal-burner",
+    "x": 26.3,
+    "y": 6.198,
+    "z": 39.8,
+    "ry": 90
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 26.75,
+    "y": 6.198,
+    "z": 38.55,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 26.75,
+    "y": 6.198,
+    "z": 43.45,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 20.85,
+    "y": 6.198,
+    "z": 43.45,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 24.6,
+    "y": 6.198,
+    "z": 43.45,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 21.2,
+    "y": 6.798,
+    "z": 43.85,
+    "ry": 0,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 22.6,
+    "y": 6.798,
+    "z": 43.85,
+    "ry": 0,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 24,
+    "y": 6.798,
+    "z": 43.85,
+    "ry": 0,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 25.4,
+    "y": 6.798,
+    "z": 43.85,
+    "ry": 0,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 26.8,
+    "y": 6.798,
+    "z": 43.85,
+    "ry": 0,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 20.45,
+    "y": 6.798,
+    "z": 41.1,
+    "ry": 90,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 20.45,
+    "y": 6.798,
+    "z": 42.2,
+    "ry": 90,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 20.45,
+    "y": 6.798,
+    "z": 43.3,
+    "ry": 90,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 29,
+    "y": 3.198,
+    "z": 39,
+    "ry": 90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.23,
+      "sunken": 0,
+      "tone": 0.52
+    }
+  },
+  {
+    "part": "cobbled-street-tile",
+    "x": 29,
+    "y": 3.198,
+    "z": 41,
+    "ry": -90,
+    "params": {
+      "gutter": "none",
+      "stoneSize": 0.25,
+      "sunken": 0,
+      "tone": 0.37
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 28.35,
+    "y": 3.248,
+    "z": 39.4,
+    "ry": 90,
+    "params": {
+      "heads": 11
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 28.35,
+    "y": 3.248,
+    "z": 40,
+    "ry": 90,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 28.35,
+    "y": 3.198,
+    "z": 42.3,
+    "ry": 90,
+    "params": {
+      "heads": 11
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 28.35,
+    "y": 3.198,
+    "z": 42.9,
+    "ry": 90,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 29.1,
+    "y": 3.198,
+    "z": 43,
+    "ry": 0,
+    "params": {
+      "seed": 7
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 23,
+    "y": 3.198,
+    "z": 44.32,
+    "ry": 0
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 25,
+    "y": 3.198,
+    "z": 44.32,
+    "ry": 0,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 27,
+    "y": 3.198,
+    "z": 44.32,
+    "ry": 0
+  },
+  {
+    "part": "agave",
+    "x": 20.9,
+    "y": 3.198,
+    "z": 44.6,
+    "ry": 35,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      0.6,
+      0.6,
+      0.6
+    ]
+  },
+  {
+    "part": "cantina-table-set",
+    "x": 16.6,
+    "y": 3.248,
+    "z": 41.7,
+    "ry": 15,
+    "params": {
+      "colorway": "cerveza-azul",
+      "chairs": 4
+    }
+  },
+  {
+    "part": "cantina-table-set",
+    "x": 19,
+    "y": 3.248,
+    "z": 43,
+    "ry": -20,
+    "params": {
+      "chairs": 2
+    }
+  },
+  {
+    "part": "elote-cart",
+    "x": 18.4,
+    "y": 3.248,
+    "z": 39.25,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 14.7,
+    "y": 3.248,
+    "z": 38.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 19.6,
+    "y": 3.248,
+    "z": 41,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 13,
+    "y": 3.198,
+    "z": 45.35,
+    "ry": 0
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 15,
+    "y": 3.198,
+    "z": 45.35,
+    "ry": 0,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 17,
+    "y": 3.198,
+    "z": 45.35,
+    "ry": 0
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 17,
+    "y": 3.198,
+    "z": 44.4,
+    "ry": 0,
+    "params": {
+      "colorway": "velada",
+      "span": "4"
+    }
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 15.4,
+    "y": 3.198,
+    "z": 22.6,
+    "ry": 0
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 30.55,
+    "y": 3.248,
+    "z": 37.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 13.6,
+    "y": 3.248,
+    "z": 38.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 15,
+    "y": 3.248,
+    "z": 44.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 19,
+    "y": 3.248,
+    "z": 44.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": -2,
+    "y": 3.248,
+    "z": 45.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 4,
+    "y": 3.248,
+    "z": 45.6,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": -12.6,
+    "y": 3.198,
+    "z": 33.4,
+    "ry": 90
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": -18.6,
+    "y": 3.198,
+    "z": 38.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "colonial-lamp-post",
+    "x": 16.35,
+    "y": 3.248,
+    "z": 29.6,
+    "ry": 90
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 16.3,
+    "y": 3.248,
+    "z": 26.5,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 16.3,
+    "y": 3.248,
+    "z": 31.6,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 16.3,
+    "y": 3.248,
+    "z": 33.3,
+    "ry": 90,
+    "params": {
+      "heads": 12
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 18,
+    "y": 3.198,
+    "z": 27.5,
+    "ry": 0,
+    "params": {
+      "span": "4"
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 18,
+    "y": 3.198,
+    "z": 30,
+    "ry": 0,
+    "params": {
+      "span": "4"
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 18,
+    "y": 3.198,
+    "z": 32.5,
+    "ry": 0,
+    "params": {
+      "span": "4"
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 27.5,
+    "y": 3.198,
+    "z": 36,
+    "ry": 90,
+    "params": {
+      "colorway": "sol",
+      "span": "4"
+    }
+  },
+  {
+    "part": "papel-picado-string",
+    "x": 1,
+    "y": 3.198,
+    "z": 45.6,
+    "ry": 0,
+    "params": {
+      "span": "6"
+    }
+  },
+  {
+    "part": "plaza-kiosco",
+    "x": 1,
+    "y": 3.248,
+    "z": 40,
+    "ry": 90
+  },
+  {
+    "part": "plaza-fountain",
+    "x": 10.2,
+    "y": 3.248,
+    "z": 40.6,
+    "ry": 22
+  },
+  {
+    "part": "plaza-bench",
+    "x": -4.9,
+    "y": 3.248,
+    "z": 39.2,
+    "ry": 90
+  },
+  {
+    "part": "plaza-bench",
+    "x": 6.9,
+    "y": 3.248,
+    "z": 41.6,
+    "ry": -90,
+    "params": {
+      "colorway": "verde-plaza"
+    }
+  },
+  {
+    "part": "plaza-bench",
+    "x": 6.4,
+    "y": 3.248,
+    "z": 36.6,
+    "ry": -56
+  },
+  {
+    "part": "tiered-ofrenda-altar",
+    "x": -10.5,
+    "y": 3.248,
+    "z": 39.5,
+    "ry": 90,
+    "params": {
+      "tiers": "7",
+      "colorway": "fiesta"
+    }
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": -9.3,
+    "y": 3.248,
+    "z": 39.5,
+    "ry": 90
+  },
+  {
+    "part": "offerings-tray",
+    "x": -8.4,
+    "y": 3.248,
+    "z": 39.5,
+    "ry": 90,
+    "params": {
+      "spread": 1.2
+    }
+  },
+  {
+    "part": "brass-candelabra",
+    "x": -8.6,
+    "y": 3.248,
+    "z": 37.9,
+    "ry": 0,
+    "params": {
+      "arms": "7"
+    }
+  },
+  {
+    "part": "brass-candelabra",
+    "x": -8.6,
+    "y": 3.248,
+    "z": 41.1,
+    "ry": 0,
+    "params": {
+      "arms": "5"
+    }
+  },
+  {
+    "part": "copal-burner",
+    "x": -7.7,
+    "y": 3.248,
+    "z": 38.6,
+    "ry": 90
+  },
+  {
+    "part": "pan-de-muerto-plate",
+    "x": -7.8,
+    "y": 3.248,
+    "z": 40.3,
+    "ry": 0,
+    "params": {
+      "count": "4"
+    }
+  },
+  {
+    "part": "ofrenda-portrait-frame",
+    "x": -8.1,
+    "y": 3.248,
+    "z": 40.9,
+    "ry": 60
+  },
+  {
+    "part": "sugar-skull",
+    "x": -7.6,
+    "y": 3.248,
+    "z": 39.6,
+    "ry": 80,
+    "params": {
+      "size": "large"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": -7.9,
+    "y": 3.248,
+    "z": 37.6,
+    "ry": 90,
+    "params": {
+      "count": 12
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": -7.9,
+    "y": 3.248,
+    "z": 41.6,
+    "ry": 90,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "market-stall",
+    "x": -9.6,
+    "y": 3.248,
+    "z": 44.9,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "goods": "flowers"
+    }
+  },
+  {
+    "part": "market-stall",
+    "x": -7,
+    "y": 3.248,
+    "z": 44.9,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "goods": "bread",
+      "colorway": "anil"
+    }
+  },
+  {
+    "part": "market-stall",
+    "x": -4.4,
+    "y": 3.248,
+    "z": 44.9,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "goods": "skulls",
+      "colorway": "verde"
+    }
+  },
+  {
+    "part": "flower-hand-cart",
+    "x": 12.9,
+    "y": 3.248,
+    "z": 43.3,
+    "ry": 10,
+    "params": {
+      "load": "heap"
+    }
+  },
+  {
+    "part": "cantina-table-set",
+    "x": 9.3,
+    "y": 3.248,
+    "z": 35.5,
+    "ry": 15,
+    "params": {
+      "chairs": 2
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": -0.6,
+    "y": 3.248,
+    "z": 34.6,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 3.3,
+    "y": 3.248,
+    "z": 34.5,
+    "ry": 20
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": -3.2,
+    "y": 3.248,
+    "z": 34.6,
+    "ry": 0
+  },
+  {
+    "part": "flower-vendor",
+    "x": 12.3,
+    "y": 3.248,
+    "z": 41.6,
+    "ry": 70,
+    "anim": "Talking",
+    "params": {
+      "colorway": "feria"
+    }
+  },
+  {
+    "part": "grandmother-rebozo",
+    "x": -9.5,
+    "y": 3.248,
+    "z": 43.3,
+    "ry": 5,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "barro",
+      "age": "adult",
+      "build": 1.06,
+      "hair": "#2a2a30"
+    },
+    "anim": "Talking"
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": 31,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": 33,
+    "y": 3.198,
+    "z": 39,
+    "ry": 0,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": 31,
+    "y": 3.198,
+    "z": 41,
+    "ry": 0,
+    "params": {
+      "crossPath": false,
+      "vigil": "ofrenda",
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "marigold-pickup",
+    "x": 33.4,
+    "y": 3.248,
+    "z": 36.95,
+    "ry": -90,
+    "params": {
+      "load": 1
+    }
+  },
+  {
+    "part": "grave-cross",
+    "x": 36.4,
+    "y": 3.198,
+    "z": 23.6,
+    "ry": 60,
+    "params": {
+      "material": "wood",
+      "variation": 6,
+      "height": 1.5
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 36.9,
+    "y": 3.198,
+    "z": 24.4,
+    "ry": 60,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 35.8,
+    "y": 3.198,
+    "z": 24.4,
+    "ry": 0
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 37.5,
+    "y": 3.198,
+    "z": 28.5,
+    "ry": 0,
+    "params": {
+      "seed": 6
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": 38.6,
+    "y": 2.349,
+    "z": 14.2,
+    "ry": -20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 7,
+      "spread": 1.05
+    }
+  },
+  {
+    "part": "agave",
+    "x": 35.4,
+    "y": 2.146,
+    "z": 17.6,
+    "ry": 15,
+    "params": {
+      "colorway": "ceniza"
+    }
+  },
+  {
+    "part": "agave",
+    "x": 40.4,
+    "y": 2.479,
+    "z": 19.2,
+    "ry": 75,
+    "s": [
+      0.8,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 36.8,
+    "y": 1.585,
+    "z": 11.4,
+    "ry": 40,
+    "s": [
+      1.2,
+      1.2,
+      1.2
+    ]
+  },
+  {
+    "part": "mesquite-tree",
+    "x": 4.5,
+    "y": 3.198,
+    "z": 18.5,
+    "ry": 23
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 10,
+    "y": 3.198,
+    "z": 24,
+    "ry": 90
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": 0.4,
+    "y": 3.198,
+    "z": 23.5,
+    "ry": -90,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "agave",
+    "x": 13.5,
+    "y": 3.198,
+    "z": 24,
+    "ry": 70,
+    "params": {
+      "colorway": "verde"
+    }
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 3.4,
+    "y": 3.198,
+    "z": 24.2,
+    "ry": 15
+  },
+  {
+    "part": "agave",
+    "x": 36,
+    "y": 3.198,
+    "z": 26,
+    "ry": 40
+  },
+  {
+    "part": "xoloitzcuintli",
+    "x": 18.7,
+    "y": 3.318,
+    "z": 24.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "burro-with-panniers",
+    "x": 18.1,
+    "y": 3.248,
+    "z": 26.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "skeleton-mariachi",
+    "x": 16.9,
+    "y": 3.248,
+    "z": 34,
+    "ry": 5,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Walk",
+    "params": {
+      "instrument": "trumpet",
+      "colorway": "gala",
+      "build": 1.1
+    }
+  },
+  {
+    "part": "skeleton-mariachi",
+    "x": 18.1,
+    "y": 3.248,
+    "z": 33.3,
+    "ry": -5,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "marfil",
+      "instrument": "none",
+      "build": 1.02,
+      "marigolds": true,
+      "tie": "#d94f8c"
+    },
+    "anim": "Walk"
+  },
+  {
+    "part": "skeleton-mariachi",
+    "x": 19.2,
+    "y": 3.248,
+    "z": 34.4,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Walk",
+    "params": {
+      "instrument": "trumpet",
+      "colorway": "luto",
+      "build": 0.95,
+      "tie": "#2f5fa8"
+    }
+  },
+  {
+    "part": "la-catrina",
+    "x": 17,
+    "y": 3.248,
+    "z": 36.4,
+    "ry": 20,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "hat": "flowers",
+      "veladora": true
+    },
+    "anim": "Walk formal"
+  },
+  {
+    "part": "el-catrin",
+    "x": 18.5,
+    "y": 3.248,
+    "z": 37.1,
+    "ry": -10,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Walk formal"
+  },
+  {
+    "part": "procession-float",
+    "x": 13.4,
+    "y": 3.248,
+    "z": 36.4,
+    "ry": 90
+  },
+  {
+    "part": "mojiganga",
+    "x": 12,
+    "y": 3.248,
+    "z": 38.6,
+    "ry": 60
+  },
+  {
+    "part": "cemetery-gate",
+    "x": 18,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 15,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 13,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 11,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "end"
+    }
+  },
+  {
+    "part": "iron-cemetery-fence-run",
+    "x": 21,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "opening": "solid"
+    }
+  },
+  {
+    "part": "iron-cemetery-fence-run",
+    "x": 23,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "opening": "solid"
+    }
+  },
+  {
+    "part": "iron-cemetery-fence-run",
+    "x": 25,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "opening": "gate"
+    }
+  },
+  {
+    "part": "iron-cemetery-fence-run",
+    "x": 27,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "opening": "solid"
+    }
+  },
+  {
+    "part": "iron-cemetery-fence-run",
+    "x": 29,
+    "y": 3.198,
+    "z": 21.5,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "piece": "end",
+      "opening": "solid"
+    }
+  },
+  {
+    "part": "flower-bicycle",
+    "x": 13.9,
+    "y": 3.198,
+    "z": 23.6,
+    "ry": 8
+  },
+  {
+    "part": "flower-vendor",
+    "x": 15,
+    "y": 3.198,
+    "z": 24.9,
+    "ry": 65,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "manta",
+      "figure": "feminine",
+      "age": "adult",
+      "build": 0.9,
+      "hair": "#2a2a30",
+      "straw": "#cdc2a6"
+    },
+    "anim": "Talking"
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 3.198,
+    "z": 17,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 7
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 3.198,
+    "z": 19,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 6
+    }
+  },
+  {
+    "part": "panteon-stair",
+    "x": 18,
+    "y": 3.198,
+    "z": 14,
+    "ry": 0,
+    "params": {
+      "tone": 0.35,
+      "cheeks": "both"
+    }
+  },
+  {
+    "part": "panteon-stair",
+    "x": 18,
+    "y": 5.198,
+    "z": 10,
+    "ry": 0,
+    "params": {
+      "cheeks": "none",
+      "tone": 0.45
+    }
+  },
+  {
+    "part": "panteon-stair",
+    "x": 18,
+    "y": 7.198,
+    "z": 7,
+    "ry": 0,
+    "params": {
+      "tone": 0.55,
+      "cheeks": "both"
+    }
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": 18,
+    "y": 3.278,
+    "z": 16.9,
+    "ry": 0
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.55,
+    "y": 3.198,
+    "z": 16.2,
+    "ry": 90,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.45,
+    "y": 3.198,
+    "z": 16.2,
+    "ry": -90,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 22.4,
+    "y": 3.138,
+    "z": 17.3,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 24,
+    "y": 3.198,
+    "z": 17.3,
+    "ry": 0,
+    "params": {
+      "kind": "slab",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 25.6,
+    "y": 3.198,
+    "z": 17.3,
+    "ry": 0,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 27.2,
+    "y": 3.138,
+    "z": 17.3,
+    "ry": 0,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 28.8,
+    "y": 3.138,
+    "z": 17.3,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "family-mausoleum",
+    "x": 12.8,
+    "y": 3.198,
+    "z": 17.6,
+    "ry": 90,
+    "params": {
+      "kind": "crypt",
+      "colorway": "amarilla"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 12.2,
+    "y": 3.198,
+    "z": 14.9,
+    "ry": 90
+  },
+  {
+    "part": "stone-grave-angel",
+    "x": 28.4,
+    "y": 3.198,
+    "z": 14.9,
+    "ry": 0
+  },
+  {
+    "part": "grave-cross",
+    "x": 24.6,
+    "y": 3.198,
+    "z": 14.7,
+    "ry": 0,
+    "params": {
+      "material": "iron"
+    }
+  },
+  {
+    "part": "grave-cross",
+    "x": 22.2,
+    "y": 3.198,
+    "z": 14.7,
+    "ry": 0,
+    "params": {
+      "material": "wood",
+      "variation": 3
+    }
+  },
+  {
+    "part": "ofrenda-portrait-frame",
+    "x": 22.4,
+    "y": 3.198,
+    "z": 18.65,
+    "ry": 0,
+    "params": {
+      "colorway": "angelito"
+    }
+  },
+  {
+    "part": "copal-burner",
+    "x": 23.6,
+    "y": 3.198,
+    "z": 18.6,
+    "ry": 0
+  },
+  {
+    "part": "altar-figurine",
+    "x": 24,
+    "y": 3.198,
+    "z": 18.55,
+    "ry": 0,
+    "params": {
+      "set": "wedding"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 15.2,
+    "y": 3.198,
+    "z": 19.9,
+    "ry": 0,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 26.4,
+    "y": 3.198,
+    "z": 18.6,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 15.2,
+    "y": 3.198,
+    "z": 15.6,
+    "ry": 0
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 10.7,
+    "y": 3.198,
+    "z": 20.5,
+    "ry": 0
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 29.4,
+    "y": 3.198,
+    "z": 19.6,
+    "ry": 0,
+    "params": {
+      "seed": 3
+    }
+  },
+  {
+    "part": "grandmother-rebozo",
+    "x": 37.437,
+    "y": 5.198,
+    "z": -2.846,
+    "ry": -46,
+    "params": {
+      "colorway": "luto",
+      "age": "adult",
+      "build": 0.94,
+      "hair": "#2a2a30",
+      "rebozo": "#1f3f74",
+      "coat": "#2a2a30"
+    },
+    "anim": "Planting"
+  },
+  {
+    "part": "calavera-child",
+    "x": 38.565,
+    "y": 5.198,
+    "z": -2.686,
+    "ry": -61,
+    "params": {
+      "figure": "masculine",
+      "age": "teen",
+      "colorway": "luto",
+      "hair": "#2a2a30"
+    },
+    "anim": "Holding lantern"
+  },
+  {
+    "part": "flower-vendor",
+    "x": 29.174,
+    "y": 7.198,
+    "z": 1.301,
+    "ry": 22,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "barro",
+      "age": "old",
+      "build": 0.96,
+      "hair": "#b0b7ba",
+      "stache": "#b0b7ba"
+    },
+    "anim": "Idle"
+  },
+  {
+    "part": "grandmother-rebozo",
+    "x": 21.04,
+    "y": 3.198,
+    "z": 16.141,
+    "ry": -5,
+    "rx": -180,
+    "rz": -180,
+    "anim": "Idle",
+    "params": {
+      "colorway": "panteon",
+      "build": 0.9,
+      "rebozo": "#2f7a4a",
+      "coat": "#7a5335",
+      "fringe": "#2f7a4a"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 16.3,
+    "y": 3.198,
+    "z": -31.45,
+    "ry": -88,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 19.1,
+    "y": 3.198,
+    "z": -31.1,
+    "ry": -71,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 8.25,
+    "y": 3.138,
+    "z": -30.4,
+    "ry": -85,
+    "params": {
+      "kind": "box",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 11.9,
+    "y": 3.198,
+    "z": -30.388,
+    "ry": 89,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 10.7,
+    "y": 3.198,
+    "z": -30.4,
+    "ry": 89,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 13.85,
+    "y": 3.198,
+    "z": -29.7,
+    "ry": -87,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 5.8,
+    "y": 3.198,
+    "z": -29.35,
+    "ry": -45,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 17,
+    "y": 5.198,
+    "z": -27.95,
+    "ry": -63,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 11.55,
+    "y": 5.198,
+    "z": -27.23,
+    "ry": 89,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 10.35,
+    "y": 5.138,
+    "z": -27.25,
+    "ry": 89,
+    "params": {
+      "kind": "box",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 14.7,
+    "y": 5.198,
+    "z": -26.9,
+    "ry": 90,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 13.5,
+    "y": 5.198,
+    "z": -26.9,
+    "ry": 90,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 22.451,
+    "y": 7.198,
+    "z": -26.256,
+    "ry": -87,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 23.65,
+    "y": 7.198,
+    "z": -26.2,
+    "ry": -87,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "kind": "mound",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 17.35,
+    "y": 7.198,
+    "z": -25.15,
+    "ry": -73,
+    "params": {
+      "colorway": "white",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 26.45,
+    "y": 7.198,
+    "z": -25.15,
+    "ry": -70,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 8.451,
+    "y": 7.198,
+    "z": -24.404,
+    "ry": -88,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 9.65,
+    "y": 7.198,
+    "z": -24.45,
+    "ry": -88,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 1.95,
+    "y": 3.198,
+    "z": -23.75,
+    "ry": -17,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 6.809,
+    "y": 7.198,
+    "z": -19.816,
+    "ry": -19,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 7.2,
+    "y": 7.198,
+    "z": -20.95,
+    "ry": -19,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 33.461,
+    "y": 7.198,
+    "z": -18.406,
+    "ry": 18,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 33.1,
+    "y": 7.138,
+    "z": -19.55,
+    "ry": 18,
+    "params": {
+      "kind": "box",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 3.627,
+    "y": 5.198,
+    "z": -17.727,
+    "ry": -21,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 4.05,
+    "y": 5.198,
+    "z": -18.85,
+    "ry": -21,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 0.55,
+    "y": 3.198,
+    "z": -18.5,
+    "ry": -85,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 6.85,
+    "y": 7.198,
+    "z": -17.8,
+    "ry": 3,
+    "params": {
+      "kind": "slab",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 37.508,
+    "y": 5.198,
+    "z": -16.038,
+    "ry": 28,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 36.95,
+    "y": 5.198,
+    "z": -17.1,
+    "ry": 28,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 0.9,
+    "y": 3.198,
+    "z": -16.4,
+    "ry": -21,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 34.113,
+    "y": 7.198,
+    "z": -15.201,
+    "ry": -2,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 34.15,
+    "y": 7.198,
+    "z": -16.4,
+    "ry": -2,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 38.43,
+    "y": 5.198,
+    "z": -13.18,
+    "ry": 21,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 38,
+    "y": 5.138,
+    "z": -14.3,
+    "ry": 21,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 41.5,
+    "y": 3.198,
+    "z": -14.3,
+    "ry": -23,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "whitewash"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 6.15,
+    "y": 7.138,
+    "z": -13.25,
+    "ry": -21,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 33.8,
+    "y": 7.138,
+    "z": -13.25,
+    "ry": 5,
+    "params": {
+      "kind": "box",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 2.697,
+    "y": 5.198,
+    "z": -10.651,
+    "ry": 2,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 2.65,
+    "y": 5.198,
+    "z": -11.85,
+    "ry": 2,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 39.16,
+    "y": 5.198,
+    "z": -10.042,
+    "ry": 23,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 38.7,
+    "y": 5.198,
+    "z": -11.15,
+    "ry": 23,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 0.185,
+    "y": 3.198,
+    "z": -9.6,
+    "ry": -1,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 0.2,
+    "y": 3.198,
+    "z": -10.8,
+    "ry": -1,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 5.395,
+    "y": 7.198,
+    "z": -10.102,
+    "ry": -5,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 5.45,
+    "y": 7.198,
+    "z": -10.8,
+    "ry": -5,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 35.35,
+    "y": 7.198,
+    "z": -10.482,
+    "ry": 88,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 34.15,
+    "y": 7.198,
+    "z": -10.45,
+    "ry": 88,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 2.65,
+    "y": 5.198,
+    "z": -8.7,
+    "ry": -5,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 34.862,
+    "y": 7.198,
+    "z": -7.15,
+    "ry": 1,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 34.85,
+    "y": 7.198,
+    "z": -8.35,
+    "ry": 1,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 40.596,
+    "y": 5.198,
+    "z": -8.256,
+    "ry": 85,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 39.4,
+    "y": 5.138,
+    "z": -8.35,
+    "ry": 85,
+    "params": {
+      "kind": "box",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 39.75,
+    "y": 5.198,
+    "z": -6.6,
+    "ry": 88,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 8.836,
+    "y": 7.198,
+    "z": -4.541,
+    "ry": 20,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 8.6,
+    "y": 7.198,
+    "z": -5.2,
+    "ry": 20,
+    "params": {
+      "colorway": "cielo"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 6.15,
+    "y": 5.138,
+    "z": -3.8,
+    "ry": 20,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 2.3,
+    "y": 3.198,
+    "z": -3.45,
+    "ry": 22,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 31.236,
+    "y": 7.198,
+    "z": -2.219,
+    "ry": -43,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 32.05,
+    "y": 7.198,
+    "z": -3.1,
+    "ry": -43,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 10.896,
+    "y": 7.198,
+    "z": -1.332,
+    "ry": 27,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 10.35,
+    "y": 7.198,
+    "z": -2.4,
+    "ry": 27,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 36.25,
+    "y": 5.138,
+    "z": -1.7,
+    "ry": 46,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 38.35,
+    "y": 5.198,
+    "z": -1.7,
+    "ry": 17,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 7.033,
+    "y": 5.198,
+    "z": -2.083,
+    "ry": -26,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 7.55,
+    "y": 5.138,
+    "z": -1,
+    "ry": -26,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "box",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 29.95,
+    "y": 7.198,
+    "z": -0.65,
+    "ry": -22,
+    "params": {
+      "colorway": "white",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 4.4,
+    "y": 3.198,
+    "z": -0.3,
+    "ry": -25,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 34.046,
+    "y": 5.198,
+    "z": 1.511,
+    "ry": -22,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 34.5,
+    "y": 5.198,
+    "z": 0.4,
+    "ry": -22,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 31.936,
+    "y": 5.198,
+    "z": 4.307,
+    "ry": -23,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 32.4,
+    "y": 5.198,
+    "z": 3.2,
+    "ry": -23,
+    "params": {
+      "kind": "mound",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 37.3,
+    "y": 3.198,
+    "z": 3.2,
+    "ry": 26,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "cielo"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 14.2,
+    "y": 7.138,
+    "z": 4.25,
+    "ry": 21,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 26.8,
+    "y": 7.198,
+    "z": 4.6,
+    "ry": 46,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 35.049,
+    "y": 3.198,
+    "z": 6.39,
+    "ry": -25,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 35.55,
+    "y": 3.198,
+    "z": 5.3,
+    "ry": -25,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 24.585,
+    "y": 7.198,
+    "z": 7.23,
+    "ry": -43,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 25.4,
+    "y": 7.198,
+    "z": 6.35,
+    "ry": -43,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 20.809,
+    "y": 7.198,
+    "z": 8.249,
+    "ry": -2,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 20.85,
+    "y": 7.198,
+    "z": 7.05,
+    "ry": -2,
+    "params": {
+      "kind": "mound",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 11.46,
+    "y": 5.198,
+    "z": 6.763,
+    "ry": -25,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 11.75,
+    "y": 5.198,
+    "z": 7.4,
+    "ry": -25,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "whitewash"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 27.74,
+    "y": 5.198,
+    "z": 8.985,
+    "ry": -42,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 28.55,
+    "y": 5.198,
+    "z": 8.1,
+    "ry": -42,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 22.95,
+    "y": 7.138,
+    "z": 8.45,
+    "ry": 89,
+    "params": {
+      "kind": "box",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 15.316,
+    "y": 5.198,
+    "z": 10.29,
+    "ry": 68,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 14.2,
+    "y": 5.198,
+    "z": 9.85,
+    "ry": 68,
+    "params": {
+      "kind": "mound",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 22.4,
+    "y": 5.198,
+    "z": 10.571,
+    "ry": 89,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 21.2,
+    "y": 5.198,
+    "z": 10.55,
+    "ry": 89,
+    "params": {
+      "colorway": "white",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 25.75,
+    "y": 5.198,
+    "z": 10.55,
+    "ry": 66,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 31.186,
+    "y": 3.198,
+    "z": 11,
+    "ry": 50,
+    "params": {
+      "count": 11
+    }
+  },
+  {
+    "part": "childs-grave",
+    "x": 30.65,
+    "y": 3.198,
+    "z": 10.55,
+    "ry": 50,
+    "params": {
+      "colorway": "cielo"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 29.25,
+    "y": 3.138,
+    "z": 12.3,
+    "ry": 49,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "kind": "box",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 13.594,
+    "y": 3.198,
+    "z": 13.014,
+    "ry": 72,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 12.45,
+    "y": 3.198,
+    "z": 12.65,
+    "ry": 72,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 14.9,
+    "y": 3.198,
+    "z": 13.7,
+    "ry": -25,
+    "params": {
+      "kind": "mound",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 20.958,
+    "y": 3.198,
+    "z": 15.245,
+    "ry": 5,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 20.85,
+    "y": 3.138,
+    "z": 14.05,
+    "ry": 5,
+    "params": {
+      "kind": "box",
+      "colorway": "cobalt"
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 31.092,
+    "y": 7.198,
+    "z": -21.363,
+    "ry": 50,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 34.245,
+    "y": 7.198,
+    "z": -5.753,
+    "ry": -15,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 37.437,
+    "y": 5.198,
+    "z": -3.758,
+    "ry": -15,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 27.907,
+    "y": 7.198,
+    "z": 1.334,
+    "ry": -55,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 28.383,
+    "y": 7.198,
+    "z": 3.93,
+    "ry": -55,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 30.89,
+    "y": 5.198,
+    "z": 5.593,
+    "ry": -55,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 32.283,
+    "y": 3.198,
+    "z": 9.501,
+    "ry": -55,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 13.453,
+    "y": 7.198,
+    "z": 1.309,
+    "ry": -55,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 10.716,
+    "y": 5.198,
+    "z": 3.299,
+    "ry": -55,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 9.323,
+    "y": 3.198,
+    "z": 7.207,
+    "ry": -55,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 3
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 7.496,
+    "y": 7.198,
+    "z": -7.354,
+    "ry": -10,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 4.929,
+    "y": 5.198,
+    "z": -5.784,
+    "ry": -10,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 0.799,
+    "y": 3.198,
+    "z": -6.173,
+    "ry": -10,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "panteon-chapel",
+    "x": 18,
+    "y": 9.198,
+    "z": -18,
+    "ry": 0
+  },
+  {
+    "part": "nicho-wall-run",
+    "x": 23,
+    "y": 9.198,
+    "z": -20.6,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "nicho-wall-run",
+    "x": 25,
+    "y": 9.198,
+    "z": -20.6,
+    "ry": 0,
+    "params": {
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "nicho-wall-run",
+    "x": 27,
+    "y": 9.198,
+    "z": -20.6,
+    "ry": 0,
+    "params": {
+      "piece": "end"
+    }
+  },
+  {
+    "part": "nicho-wall-run",
+    "x": 13,
+    "y": 9.198,
+    "z": -20.6,
+    "ry": 0,
+    "params": {
+      "colorway": "cal",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "nicho-wall-run",
+    "x": 11,
+    "y": 9.198,
+    "z": -20.6,
+    "ry": 0,
+    "params": {
+      "piece": "end",
+      "colorway": "cal"
+    }
+  },
+  {
+    "part": "cirio-stand",
+    "x": 15.4,
+    "y": 9.198,
+    "z": -13.4,
+    "ry": 0
+  },
+  {
+    "part": "cirio-stand",
+    "x": 20.6,
+    "y": 9.198,
+    "z": -13.4,
+    "ry": 0
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": 4,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 7
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": 2,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 9
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": 0,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 2
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -2,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 0
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -4,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 4
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -6,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 6
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -8,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 9
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 5
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": 18,
+    "y": 9.198,
+    "z": -12,
+    "ry": 0,
+    "params": {
+      "edging": "sides",
+      "pebbles": 7
+    }
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": 18,
+    "y": 9.278,
+    "z": 3.4,
+    "ry": 0
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": 1,
+    "ry": 90,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": 1,
+    "ry": -90,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -1,
+    "ry": 90,
+    "params": {
+      "count": 10
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -1,
+    "ry": -90,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -3,
+    "ry": 90,
+    "params": {
+      "count": 11
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -3,
+    "ry": -90,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -5,
+    "ry": -90,
+    "params": {
+      "count": 11
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -7,
+    "ry": 90,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -7,
+    "ry": -90,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -9,
+    "ry": 90,
+    "params": {
+      "count": 4
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -9,
+    "ry": -90,
+    "params": {
+      "count": 5
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 16.6,
+    "y": 9.198,
+    "z": -11,
+    "ry": 90,
+    "params": {
+      "count": 7
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 19.4,
+    "y": 9.198,
+    "z": -11,
+    "ry": -90,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "family-mausoleum",
+    "x": 12.6,
+    "y": 9.198,
+    "z": -15.6,
+    "ry": 90,
+    "params": {
+      "kind": "angel"
+    }
+  },
+  {
+    "part": "family-mausoleum",
+    "x": 13.2,
+    "y": 9.198,
+    "z": -9.4,
+    "ry": 90,
+    "params": {
+      "kind": "crypt",
+      "colorway": "gris"
+    }
+  },
+  {
+    "part": "family-mausoleum",
+    "x": 25.6,
+    "y": 9.198,
+    "z": -16.4,
+    "ry": 0,
+    "params": {
+      "kind": "cantera"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 22.2,
+    "y": 9.138,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 23.8,
+    "y": 9.138,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 25.4,
+    "y": 9.198,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 27,
+    "y": 9.198,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 28.6,
+    "y": 9.138,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 30.2,
+    "y": 9.198,
+    "z": -10,
+    "ry": 0,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 22.2,
+    "y": 9.138,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 23.8,
+    "y": 9.138,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "kind": "raised-cross",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 25.4,
+    "y": 9.198,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "kind": "slab",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 27,
+    "y": 9.198,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "kind": "mound",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 28.6,
+    "y": 9.138,
+    "z": -5.5,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "ochre"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 22.2,
+    "y": 9.198,
+    "z": -1,
+    "ry": 0,
+    "params": {
+      "colorway": "cobalt",
+      "kind": "slab"
+    }
+  },
+  {
+    "part": "grave-plot",
+    "x": 23.8,
+    "y": 9.138,
+    "z": -1,
+    "ry": 0,
+    "params": {
+      "kind": "box",
+      "colorway": "white"
+    }
+  },
+  {
+    "part": "tiered-ofrenda-altar",
+    "x": 25.4,
+    "y": 9.198,
+    "z": -1.2,
+    "ry": 0,
+    "params": {
+      "colorway": "morado",
+      "tiers": "3"
+    }
+  },
+  {
+    "part": "cempasuchil-arch",
+    "x": 25.4,
+    "y": 9.198,
+    "z": -0.3,
+    "ry": 0,
+    "params": {
+      "colorway": "cal"
+    }
+  },
+  {
+    "part": "grandmother-rebozo",
+    "x": 26.9,
+    "y": 9.198,
+    "z": -3,
+    "ry": -40,
+    "anim": "Idle"
+  },
+  {
+    "part": "calavera-child",
+    "x": 25.6,
+    "y": 9.198,
+    "z": -2.8,
+    "ry": -10,
+    "anim": "Holding lantern"
+  },
+  {
+    "part": "stone-grave-angel",
+    "x": 14,
+    "y": 9.198,
+    "z": -3.6,
+    "ry": 90,
+    "params": {
+      "colorway": "marmol",
+      "wings": "swept"
+    }
+  },
+  {
+    "part": "alebrije",
+    "x": 15.6,
+    "y": 9.198,
+    "z": 1.4,
+    "ry": 30,
+    "params": {
+      "creature": "dragon"
+    }
+  },
+  {
+    "part": "brass-candelabra",
+    "x": 24.1,
+    "y": 9.198,
+    "z": 0.6,
+    "ry": 0
+  },
+  {
+    "part": "sugar-skull",
+    "x": 26.6,
+    "y": 9.198,
+    "z": -1.3,
+    "ry": -20
+  },
+  {
+    "part": "altar-figurine",
+    "x": 24.5,
+    "y": 9.198,
+    "z": 0.3,
+    "ry": 10,
+    "params": {
+      "set": "musicians",
+      "colorway": "azul"
+    }
+  },
+  {
+    "part": "pan-de-muerto-plate",
+    "x": 26.3,
+    "y": 9.198,
+    "z": 0.2,
+    "ry": 0,
+    "params": {
+      "count": "2"
+    }
+  },
+  {
+    "part": "offerings-tray",
+    "x": 22.8,
+    "y": 9.198,
+    "z": 0.4,
+    "ry": 0
+  },
+  {
+    "part": "veladora-votives",
+    "x": 21.4,
+    "y": 9.198,
+    "z": -3.2,
+    "ry": 0,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 29.6,
+    "y": 9.198,
+    "z": -7.5,
+    "ry": 0,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": 21.4,
+    "y": 9.198,
+    "z": -8,
+    "ry": 0,
+    "params": {
+      "count": 8
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 11.2,
+    "y": 9.198,
+    "z": -6.8,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 29.8,
+    "y": 9.198,
+    "z": -12.8,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": 12,
+    "y": 9.198,
+    "z": -19.6,
+    "ry": 0
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 29.8,
+    "y": 9.198,
+    "z": -16.2,
+    "ry": 0,
+    "params": {
+      "seed": 5
+    }
+  },
+  {
+    "part": "panteon-cypress",
+    "x": 10.6,
+    "y": 9.198,
+    "z": -12.4,
+    "ry": 0,
+    "params": {
+      "seed": 2
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 15,
+    "ry": -90,
+    "params": {
+      "piece": "end",
+      "colorway": "tierra"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 17,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 19,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 21,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 23,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 25,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 27,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 29,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 31,
+    "ry": 90,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -13.8,
+    "y": 3.198,
+    "z": 33,
+    "ry": 90,
+    "params": {
+      "piece": "end",
+      "colorway": "tierra"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -12.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -10.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -8.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -6.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -4.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -2.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": -0.6,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 1.4,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 3.4,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "colorway": "tierra",
+      "piece": "straight"
+    }
+  },
+  {
+    "part": "cemetery-wall-run",
+    "x": 5.4,
+    "y": 3.198,
+    "z": 14.2,
+    "ry": 0,
+    "params": {
+      "piece": "end",
+      "colorway": "tierra"
+    }
+  },
+  {
+    "part": "grave-cross",
+    "x": -19,
+    "y": 3.198,
+    "z": 36,
+    "ry": -90,
+    "params": {
+      "material": "wood",
+      "variation": 2,
+      "height": 1.6
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": -18.7,
+    "y": 3.198,
+    "z": 37.2,
+    "ry": -90,
+    "params": {
+      "count": 9
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": -18.8,
+    "y": 3.198,
+    "z": 34.7,
+    "ry": 0
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -25.12,
+    "y": -7.896,
+    "z": -15.712,
+    "ry": 8,
+    "params": {
+      "vigil": "dawn",
+      "crossPath": false,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -24.841,
+    "y": -7.896,
+    "z": -13.731,
+    "ry": 8,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -23.139,
+    "y": -7.896,
+    "z": -15.99,
+    "ry": 8,
+    "params": {
+      "vigil": "dawn",
+      "crossPath": false,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -22.861,
+    "y": -7.896,
+    "z": -14.01,
+    "ry": 8,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 3,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -21.159,
+    "y": -7.896,
+    "z": -16.269,
+    "ry": 8,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 6,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -20.88,
+    "y": -7.896,
+    "z": -14.288,
+    "ry": 8,
+    "params": {
+      "crossPath": false,
+      "vigil": "ofrenda",
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -24.562,
+    "y": -6.396,
+    "z": -29.164,
+    "ry": -12,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 3,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -24.978,
+    "y": -6.396,
+    "z": -27.208,
+    "ry": -12,
+    "params": {
+      "vigil": "dawn",
+      "crossPath": false,
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -25.394,
+    "y": -6.396,
+    "z": -25.252,
+    "ry": -12,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -22.606,
+    "y": -6.396,
+    "z": -28.748,
+    "ry": -12,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -23.022,
+    "y": -6.396,
+    "z": -26.792,
+    "ry": -12,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 6,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -23.438,
+    "y": -6.396,
+    "z": -24.836,
+    "ry": -12,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 2,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -33.885,
+    "y": -7.796,
+    "z": 1.796,
+    "ry": -6,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -34.094,
+    "y": -7.796,
+    "z": 3.785,
+    "ry": -6,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 3,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -31.895,
+    "y": -7.796,
+    "z": 2.005,
+    "ry": -6,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 3,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -32.105,
+    "y": -7.796,
+    "z": 3.995,
+    "ry": -6,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 2,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -29.906,
+    "y": -7.796,
+    "z": 2.215,
+    "ry": -6,
+    "params": {
+      "crossPath": false,
+      "vigil": "ofrenda",
+      "arrangement": 4
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -30.115,
+    "y": -7.796,
+    "z": 4.204,
+    "ry": -6,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 6,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -23.26,
+    "y": -6.096,
+    "z": 4.358,
+    "ry": 18,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 6,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -22.642,
+    "y": -6.096,
+    "z": 6.26,
+    "ry": 18,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -21.358,
+    "y": -6.096,
+    "z": 3.74,
+    "ry": 18,
+    "params": {
+      "vigil": "dawn",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -20.74,
+    "y": -6.096,
+    "z": 5.642,
+    "ry": 18,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 2,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -14.235,
+    "y": -4.196,
+    "z": -38.061,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 2,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -13.39,
+    "y": -4.196,
+    "z": -36.248,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -12.423,
+    "y": -4.196,
+    "z": -38.906,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 2,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -11.577,
+    "y": -4.196,
+    "z": -37.094,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 3,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -10.61,
+    "y": -4.196,
+    "z": -39.752,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -9.765,
+    "y": -4.196,
+    "z": -37.939,
+    "ry": 25,
+    "params": {
+      "vigil": "before",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -22.811,
+    "y": -3.296,
+    "z": 16.842,
+    "ry": -10,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -23.158,
+    "y": -3.296,
+    "z": 18.811,
+    "ry": -10,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -20.842,
+    "y": -3.296,
+    "z": 17.189,
+    "ry": -10,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 1,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "cempasuchil-field-tile",
+    "x": -21.189,
+    "y": -3.296,
+    "z": 19.158,
+    "ry": -10,
+    "params": {
+      "vigil": "ofrenda",
+      "arrangement": 5,
+      "crossPath": false
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -37,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 10,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -35,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 0,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -33,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 1,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -31,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 8,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -29,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 5,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -27,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 10,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -25,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 9,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -23,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 6,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -21,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 9,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "gravel-path-tile",
+    "x": -19,
+    "y": -8.196,
+    "z": -5,
+    "ry": 90,
+    "params": {
+      "edging": "sides",
+      "pebbles": 8,
+      "opening": 0.8
+    }
+  },
+  {
+    "part": "capilla-shrine",
+    "x": -16.5,
+    "y": -8.196,
+    "z": -5,
+    "ry": -90,
+    "params": {
+      "roof": "teja",
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "panteon-cypress",
+    "x": -14.6,
+    "y": -7.329,
+    "z": -2.4,
+    "ry": 0,
+    "params": {
+      "seed": 4
+    }
+  },
+  {
+    "part": "colonial-house",
+    "x": -11.5,
+    "y": -5.196,
+    "z": -25,
+    "ry": 25,
+    "params": {
+      "colorway": "blanco",
+      "width": 8,
+      "storeys": 1,
+      "facade": "tejado"
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": -11.43,
+    "y": -5.196,
+    "z": -17.751,
+    "ry": 25
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": -9.617,
+    "y": -5.196,
+    "z": -18.596,
+    "ry": 25,
+    "params": {
+      "colorway": "rosa"
+    }
+  },
+  {
+    "part": "bougainvillea-wall",
+    "x": -5.992,
+    "y": -5.196,
+    "z": -20.286,
+    "ry": 25
+  },
+  {
+    "part": "cantina-table-set",
+    "x": -6.834,
+    "y": -5.196,
+    "z": -21.383,
+    "ry": 37,
+    "params": {
+      "colorway": "cerveza-azul",
+      "chairs": 2
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": -11.042,
+    "y": -5.196,
+    "z": -20.469,
+    "ry": 25,
+    "params": {
+      "heads": 11
+    }
+  },
+  {
+    "part": "cempasuchil-pot",
+    "x": -8.323,
+    "y": -5.196,
+    "z": -21.737,
+    "ry": 25,
+    "params": {
+      "heads": 11
+    }
+  },
+  {
+    "part": "veladora-votives",
+    "x": -8.776,
+    "y": -5.196,
+    "z": -21.525,
+    "ry": 25,
+    "params": {
+      "count": 6
+    }
+  },
+  {
+    "part": "burro-with-panniers",
+    "x": -11.743,
+    "y": -5.196,
+    "z": -19.37,
+    "ry": 55,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "reins": "none",
+      "build": 0.4
+    }
+  },
+  {
+    "part": "panteon-cypress",
+    "x": -17.058,
+    "y": -5.196,
+    "z": -24.615,
+    "ry": 0,
+    "params": {
+      "seed": 9
+    }
+  },
+  {
+    "part": "agave",
+    "x": -5.254,
+    "y": -5.196,
+    "z": -24.382,
+    "ry": 40,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      0.9,
+      0.9,
+      0.9
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -31.266,
+    "y": -8.424,
+    "z": -7.296,
+    "ry": 71,
+    "s": [
+      0.9,
+      0.9,
+      0.9
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -29.118,
+    "y": -8.395,
+    "z": -7.031,
+    "ry": -70,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      0.9,
+      0.9,
+      0.9
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -26.639,
+    "y": -8.338,
+    "z": -7.046,
+    "ry": 14,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      1.03,
+      1.03,
+      1.03
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -24.44,
+    "y": -8.249,
+    "z": -7.267,
+    "ry": -83,
+    "rx": 180,
+    "rz": 180,
+    "s": [
+      0.88,
+      0.88,
+      0.88
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -19.871,
+    "y": -8.196,
+    "z": -7.145,
+    "ry": -78,
+    "s": [
+      1.08,
+      1.08,
+      1.08
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -24.664,
+    "y": -8.218,
+    "z": -11.03,
+    "ry": 47,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      0.95,
+      0.95,
+      0.95
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -22.584,
+    "y": -8.089,
+    "z": -11.322,
+    "ry": 53,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.03,
+      1.03,
+      1.03
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -20.505,
+    "y": -7.911,
+    "z": -11.614,
+    "ry": 73,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      1.1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -26.151,
+    "y": -6.825,
+    "z": -22.652,
+    "ry": 70,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      1.18,
+      1.18,
+      1.18
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -20.001,
+    "y": -6.096,
+    "z": 8.241,
+    "ry": 0,
+    "s": [
+      1.05,
+      1.05,
+      1.05
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -12.43,
+    "y": -4.702,
+    "z": -33.717,
+    "ry": -15,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.16,
+      1.16,
+      1.16
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -10.527,
+    "y": -4.239,
+    "z": -34.604,
+    "ry": -73,
+    "s": [
+      1.01,
+      1.01,
+      1.01
+    ],
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "agave",
+    "x": -8.624,
+    "y": -4.217,
+    "z": -35.492,
+    "ry": -55,
+    "params": {
+      "colorway": "ceniza"
+    },
+    "s": [
+      0.82,
+      0.82,
+      0.82
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -18.922,
+    "y": -3.296,
+    "z": 21.247,
+    "ry": 88,
+    "s": [
+      1.3,
+      1.3,
+      1.3
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -17.499,
+    "y": -2.808,
+    "z": 20.597,
+    "ry": 60,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.28,
+      1.28,
+      1.28
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -18.149,
+    "y": -0.85,
+    "z": 29.542,
+    "ry": -83,
+    "s": [
+      0.89,
+      0.89,
+      0.89
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -7.306,
+    "y": -2.657,
+    "z": 10.693,
+    "ry": 79,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.02,
+      1.02,
+      1.02
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -12.977,
+    "y": -4.017,
+    "z": 10.017,
+    "ry": 13,
+    "s": [
+      1.21,
+      1.21,
+      1.21
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -13.751,
+    "y": -3.992,
+    "z": 10.651,
+    "ry": -4,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.2,
+      1.2,
+      1.2
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -13.353,
+    "y": -4.017,
+    "z": 9.558,
+    "ry": 28,
+    "s": [
+      1.15,
+      1.15,
+      1.15
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 2.513,
+    "y": -0.227,
+    "z": 3.907,
+    "ry": -45,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      0.92,
+      0.92,
+      0.92
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -29.153,
+    "y": -5.409,
+    "z": 13.351,
+    "ry": 6,
+    "s": [
+      1.05,
+      1.05,
+      1.05
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -27.639,
+    "y": -5.066,
+    "z": 14.172,
+    "ry": 63,
+    "s": [
+      1.37,
+      1.37,
+      1.37
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -28.381,
+    "y": -4.898,
+    "z": 14.665,
+    "ry": 73,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      1.36,
+      1.36,
+      1.36
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 34.541,
+    "y": 3.195,
+    "z": 7.489,
+    "ry": 74,
+    "s": [
+      1.36,
+      1.36,
+      1.36
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 35.321,
+    "y": 0.9,
+    "z": 9.533,
+    "ry": -47,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      0.88,
+      0.88,
+      0.88
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 33.159,
+    "y": 3.195,
+    "z": 8.532,
+    "ry": -55,
+    "s": [
+      1.24,
+      1.24,
+      1.24
+    ]
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -26.93,
+    "y": -8.19,
+    "z": -1.797,
+    "ry": -84,
+    "rx": 180,
+    "rz": 180,
+    "params": {
+      "seed": 3,
+      "spread": 1.05
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -31.233,
+    "y": -8.19,
+    "z": -0.71,
+    "ry": -17,
+    "params": {
+      "seed": 7,
+      "spread": 0.9
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -8.921,
+    "y": -4.073,
+    "z": -43.614,
+    "ry": -77,
+    "params": {
+      "seed": 6,
+      "spread": 0.89
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -7.51,
+    "y": -4.194,
+    "z": -39.311,
+    "ry": 13,
+    "params": {
+      "seed": 6,
+      "spread": 1.07
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -23,
+    "y": -2.206,
+    "z": 26,
+    "ry": -57,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 5,
+      "spread": 0.89
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -24.075,
+    "y": -3.284,
+    "z": 21.549,
+    "ry": 73,
+    "params": {
+      "seed": 2,
+      "spread": 0.86
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -41,
+    "y": -7.806,
+    "z": 3,
+    "ry": 66,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 8,
+      "spread": 1.08
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -36.438,
+    "y": -7.796,
+    "z": 4.018,
+    "ry": -57,
+    "params": {
+      "seed": 5,
+      "spread": 1
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -4.27,
+    "y": -5.196,
+    "z": -31.048,
+    "ry": 62,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 8,
+      "spread": 1.03
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -7.913,
+    "y": -5.196,
+    "z": -31.29,
+    "ry": -47,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 3,
+      "spread": 1.05
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -3.633,
+    "y": -5.196,
+    "z": -26.638,
+    "ry": 37,
+    "params": {
+      "seed": 5,
+      "spread": 1.13
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -14.994,
+    "y": -6.709,
+    "z": -10.401,
+    "ry": 68,
+    "params": {
+      "seed": 8,
+      "spread": 0.97
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": -10.596,
+    "y": -6.016,
+    "z": -10.672,
+    "ry": -79,
+    "params": {
+      "seed": 6,
+      "spread": 0.89
+    }
+  },
+  {
+    "part": "mesquite-tree",
+    "x": 36.277,
+    "y": 2.958,
+    "z": 22.079,
+    "ry": 0,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "seed": 3,
+      "spread": 0.99
+    }
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -18.6,
+    "y": -7.992,
+    "z": -8,
+    "ry": -71,
+    "rx": 180,
+    "rz": 180,
+    "s": [
+      0.96,
+      0.96,
+      0.96
+    ]
+  },
+  {
+    "part": "agave",
+    "x": -36.4,
+    "y": -6.679,
+    "z": 8.6,
+    "ry": -38,
+    "rx": -180,
+    "rz": -180,
+    "params": {
+      "colorway": "maguey"
+    }
+  },
+  {
+    "part": "nopal-cactus",
+    "x": -2.6,
+    "y": 1.832,
+    "z": 48.3,
+    "ry": 87,
+    "s": [
+      1.24,
+      1.24,
+      1.24
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 4.4,
+    "y": 2.172,
+    "z": 47.8,
+    "ry": -11,
+    "rx": -180,
+    "rz": -180,
+    "s": [
+      0.94,
+      0.94,
+      0.94
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 5,
+    "y": 2.172,
+    "z": 48.5,
+    "ry": -77,
+    "rx": 180,
+    "rz": 180,
+    "s": [
+      1.19,
+      1.19,
+      1.19
+    ]
+  },
+  {
+    "part": "nopal-cactus",
+    "x": 10.2,
+    "y": 2.597,
+    "z": 47.6,
+    "ry": 44,
+    "s": [
+      1.29,
+      1.29,
+      1.29
+    ]
+  }
+]

@@ -1,0 +1,184 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/san_luto_house.gd" id="1_house_script"]
+[ext_resource type="PackedScene" path="res://assets/kit-dia-de-muertos/colonial-house.glb" id="2_colonial_glb"]
+[ext_resource type="Script" path="res://scripts/door_node.gd" id="3_door_script"]
+[ext_resource type="PackedScene" path="res://assets/kit-dia-de-muertos/tiered-ofrenda-altar.glb" id="4_altar"]
+[ext_resource type="PackedScene" path="res://assets/kit-dia-de-muertos/cempasuchil-pot.glb" id="5_pot"]
+[ext_resource type="PackedScene" path="res://assets/kit-dia-de-muertos/copal-burner.glb" id="6_copal"]
+[ext_resource type="PackedScene" path="res://assets/kit-dia-de-muertos/veladora-votives.glb" id="7_votives"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_floor_wood"]
+albedo_color = Color(0.56, 0.28, 0.18, 1)
+roughness = 0.78
+
+[sub_resource type="StandardMaterial3D" id="Mat_stucco_inner"]
+albedo_color = Color(0.91, 0.86, 0.77, 1)
+roughness = 0.90
+
+[sub_resource type="BoxShape3D" id="BoxShape_floor_exact"]
+size = Vector3(6.04, 0.30, 7.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape_socle_ledge"]
+size = Vector3(6.04, 0.30, 0.48)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexShape_threshold_ramp"]
+points = PackedVector3Array(-3, -0.02, 4, 3, -0.02, 4, -3, 0.302, 4, 3, 0.302, 4, -3, -0.02, 4.68, 3, -0.02, 4.68)
+
+[sub_resource type="BoxShape3D" id="BoxShape_side_wall_exact"]
+size = Vector3(0.26, 4.40, 7.36)
+
+[sub_resource type="BoxShape3D" id="BoxShape_back_wall_exact"]
+size = Vector3(6.08, 4.40, 0.26)
+
+[sub_resource type="BoxShape3D" id="BoxShape_front_left_exact"]
+size = Vector3(3.49, 4.40, 0.30)
+
+[sub_resource type="BoxShape3D" id="BoxShape_front_right_exact"]
+size = Vector3(1.09, 4.40, 0.30)
+
+[sub_resource type="BoxShape3D" id="BoxShape_front_lintel_exact"]
+size = Vector3(1.50, 1.95, 0.30)
+
+[sub_resource type="BoxShape3D" id="BoxShape_ceiling_exact"]
+size = Vector3(6.00, 0.20, 7.20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_door_double"]
+size = Vector3(1.50, 2.15, 0.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_peephole"]
+size = Vector3(0.32, 0.32, 0.22)
+
+[node name="House" type="Node3D"]
+script = ExtResource("1_house_script")
+
+[node name="ColonialModel" parent="." instance=ExtResource("2_colonial_glb")]
+
+[node name="HousePhysicsBody" type="StaticBody3D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="FloorCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, -0.09)
+shape = SubResource("BoxShape_floor_exact")
+
+[node name="SocleLedgeCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 3.79)
+shape = SubResource("BoxShape_socle_ledge")
+
+[node name="ThresholdRampCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+shape = SubResource("ConvexShape_threshold_ramp")
+
+[node name="LeftWallCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.91, 2.2, -0.08)
+shape = SubResource("BoxShape_side_wall_exact")
+
+[node name="RightWallCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.91, 2.2, -0.08)
+shape = SubResource("BoxShape_side_wall_exact")
+
+[node name="BackWallCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, -3.61)
+shape = SubResource("BoxShape_back_wall_exact")
+
+[node name="FrontLeftWallCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.295, 2.2, 3.47)
+shape = SubResource("BoxShape_front_left_exact")
+
+[node name="FrontRightWallCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.495, 2.2, 3.47)
+shape = SubResource("BoxShape_front_right_exact")
+
+[node name="FrontLintelCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 3.375, 3.47)
+shape = SubResource("BoxShape_front_lintel_exact")
+
+[node name="CeilingCol" type="CollisionShape3D" parent="HousePhysicsBody"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.44, -0.08)
+shape = SubResource("BoxShape_ceiling_exact")
+
+[node name="ShellCollisions" type="Node3D" parent="."]
+
+[node name="InteriorFloor" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.148, -0.06)
+size = Vector3(5.56, 0.296, 6.84)
+material = SubResource("Mat_floor_wood")
+
+[node name="BackWall" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.83, -3.44)
+size = Vector3(5.56, 3.08, 0.08)
+material = SubResource("Mat_stucco_inner")
+
+[node name="LeftWall" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.76, 1.83, -0.06)
+size = Vector3(0.08, 3.08, 6.84)
+material = SubResource("Mat_stucco_inner")
+
+[node name="RightWall" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.76, 1.83, -0.06)
+size = Vector3(0.08, 3.08, 6.84)
+material = SubResource("Mat_stucco_inner")
+
+[node name="FrontLeftWall" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.175, 1.83, 3.32)
+size = Vector3(3.25, 3.08, 0.08)
+material = SubResource("Mat_stucco_inner")
+
+[node name="FrontRightWall" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.375, 1.83, 3.32)
+size = Vector3(0.85, 3.08, 0.08)
+material = SubResource("Mat_stucco_inner")
+
+[node name="FrontLintel" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 2.885, 3.32)
+size = Vector3(1.50, 0.97, 0.08)
+material = SubResource("Mat_stucco_inner")
+
+[node name="Ceiling" type="CSGBox3D" parent="ShellCollisions"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.42, -0.06)
+size = Vector3(5.60, 0.12, 6.88)
+material = SubResource("Mat_floor_wood")
+
+[node name="InteriorProps" type="Node3D" parent="."]
+
+[node name="HomeOfrenda" parent="InteriorProps" instance=ExtResource("4_altar")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.25, 0.30, -2.75)
+
+[node name="MarigoldPot" parent="InteriorProps" instance=ExtResource("5_pot")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.18, 0.30, -2.58)
+
+[node name="CopalBurner" parent="InteriorProps" instance=ExtResource("6_copal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.30, -2.52)
+
+[node name="Votives" parent="InteriorProps" instance=ExtResource("7_votives")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.30, 2.85)
+
+[node name="Door" type="StaticBody3D" parent="." node_paths=PackedStringArray("blocker_shape")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 1.36, 3.36)
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("3_door_script")
+blocker_shape = NodePath("CollisionShape3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door"]
+shape = SubResource("BoxShape3D_door_double")
+
+[node name="Peephole" type="Area3D" parent="." groups=["peephole"]]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.2, 1.82, 3.30)
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Peephole"]
+shape = SubResource("BoxShape3D_peephole")
+
+[node name="PeepholeLensView" type="Marker3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.2, 1.82, 3.64)
+
+[node name="InteriorSpawn" type="Marker3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.55, 0.34, -0.35)
+
+[node name="HousePrepSpawn" type="Marker3D" parent="." groups=["prep_spawn_points"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 1.05, -0.55)
+
+[node name="FootprintZone" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.06, 4.55)

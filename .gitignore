@@ -1,0 +1,16 @@
+# Fichiers générés Godot & système
+.godot/
+.DS_Store
+.mcp.json
+*.tmp
+*.bak
+
+# Compilations locales lourdes (.app, .exe, .zip)
+builds/
+
+# Assets sources non référencés par les scènes/scripts (>135 Mo économisés)
+assets/Human Basic Motions FREE/
+assets/scene-dia-de-muertos.glb
+assets/scene-dia-de-muertos.glb.import
+assets/Update 1.1 2/
+Menu de la*

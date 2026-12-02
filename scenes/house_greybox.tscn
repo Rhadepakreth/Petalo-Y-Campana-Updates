@@ -1,0 +1,102 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/door_node.gd" id="1_door"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_wall"]
+albedo_color = Color(0.84, 0.74, 0.62, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_roof"]
+albedo_color = Color(0.55, 0.26, 0.18, 1)
+
+[sub_resource type="StandardMaterial3D" id="Mat_door"]
+albedo_color = Color(0.36, 0.22, 0.12, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_door"]
+size = Vector3(1.4, 2.3, 0.18)
+
+[sub_resource type="BoxMesh" id="BoxMesh_door"]
+size = Vector3(1.4, 2.3, 0.18)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_peephole"]
+size = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_peephole"]
+size = Vector3(0.2, 0.2, 0.35)
+
+[node name="House" type="Node3D"]
+
+[node name="Walls" type="Node3D" parent="."]
+
+[node name="BackWall" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, -2.85)
+use_collision = true
+size = Vector3(6, 3.5, 0.3)
+material = SubResource("Mat_wall")
+
+[node name="LeftWall" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.85, 1.75, 0)
+use_collision = true
+size = Vector3(0.3, 3.5, 6)
+material = SubResource("Mat_wall")
+
+[node name="RightWall" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.85, 1.75, 0)
+use_collision = true
+size = Vector3(0.3, 3.5, 6)
+material = SubResource("Mat_wall")
+
+[node name="FrontLeftWall" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.85, 1.75, 2.85)
+use_collision = true
+size = Vector3(2.3, 3.5, 0.3)
+material = SubResource("Mat_wall")
+
+[node name="FrontRightWall" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.85, 1.75, 2.85)
+use_collision = true
+size = Vector3(2.3, 3.5, 0.3)
+material = SubResource("Mat_wall")
+
+[node name="FrontLintel" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9, 2.85)
+use_collision = true
+size = Vector3(1.4, 1.2, 0.3)
+material = SubResource("Mat_wall")
+
+[node name="Roof" type="CSGBox3D" parent="Walls"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.65, 0)
+use_collision = true
+size = Vector3(6.6, 0.3, 6.6)
+material = SubResource("Mat_roof")
+
+[node name="Door" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 2.85)
+collision_layer = 1
+collision_mask = 2
+script = ExtResource("1_door")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Door"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 1.15, 0)
+shape = SubResource("BoxShape3D_door")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Door"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 1.15, 0)
+mesh = SubResource("BoxMesh_door")
+surface_material_override/0 = SubResource("Mat_door")
+
+[node name="Peephole" type="Area3D" parent="." groups=["peephole"]]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.35, 1.55, 2.65)
+collision_layer = 4
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Peephole"]
+shape = SubResource("BoxShape3D_peephole")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Peephole"]
+mesh = SubResource("BoxMesh_peephole")
+
+[node name="InteriorSpawn" type="Marker3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.1, 0)
+
+[node name="FootprintZone" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 4.2)
